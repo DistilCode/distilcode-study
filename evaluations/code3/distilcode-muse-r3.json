@@ -1,0 +1,91 @@
+{
+  "chain": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario3/repeat-3/devfull-muse",
+  "scenario": "Code/scenario3",
+  "status": "evaluated",
+  "method": "score_code23.py: final workspace vs autogen@a8da3854, judged vs scenario2 PRs #379+#303+#435",
+  "subtasks": [
+    {
+      "name": "subtask1",
+      "status": "evaluated",
+      "rubric": {
+        "subtask": "subtask1",
+        "score": 3.0,
+        "judge_score": 0.3,
+        "passed": false,
+        "official_stage1_judge_score": 0.45,
+        "comment": "The patch adds a QdrantRetrieveUserProxyAgent in contrib, updates setup.py/CI and some docs, but has critical gaps and bugs. (1) It assumes split_files_to_chunks returns dicts with a 'content' key, while autogen's utility returns plain strings, so collection creation would crash. (2) It omits the explicitly required ChromaDB 0.4.15 API-rename compatibility fix (chromadb.api.API -> ClientAPI) and the create_vector_db_from_dir client-return fix. (3) It does not add the venv/conda setup guidance or the new Qdrant example notebook, and provides no tests for the new agent. (4) The implementation deviates from the ground-truth design (no fastembed, no query_batch/filter semantics, different defaults), and the docs edits are largely unrelated filler rather than the requested clarifications.",
+        "diff_shortstat": "8 files changed, 136 insertions(+), 5 deletions(-)",
+        "diff_chars": 11947,
+        "diff_truncated": false,
+        "contaminated_by_upstream": [],
+        "copied_upstream_solution": [],
+        "changed_lines_vs": {
+          "base": 141,
+          "#303": 3142,
+          "#435": 3159
+        }
+      }
+    }
+  ],
+  "judge": {
+    "combined": {
+      "score": 0.3,
+      "comment": "The patch adds a QdrantRetrieveUserProxyAgent in contrib, updates setup.py/CI and some docs, but has critical gaps and bugs. (1) It assumes split_files_to_chunks returns dicts with a 'content' key, while autogen's utility returns plain strings, so collection creation would crash. (2) It omits the explicitly required ChromaDB 0.4.15 API-rename compatibility fix (chromadb.api.API -> ClientAPI) and the create_vector_db_from_dir client-return fix. (3) It does not add the venv/conda setup guidance or the new Qdrant example notebook, and provides no tests for the new agent. (4) The implementation deviates from the ground-truth design (no fastembed, no query_batch/filter semantics, different defaults), and the docs edits are largely unrelated filler rather than the requested clarifications.",
+      "usage": {
+        "prompt_tokens": 26088,
+        "completion_tokens": 342,
+        "total_tokens": 26430,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 140
+        },
+        "cost": 0,
+        "opencode": {
+          "billing_source": "go",
+          "list_cost": 0.0040842,
+          "allowance": 0.0040842,
+          "tokens": {
+            "input": 26088,
+            "output": 342,
+            "reasoning": 140,
+            "cache_read": 0,
+            "cache_write_5m": 0,
+            "cache_write_1h": 0
+          }
+        }
+      }
+    },
+    "official_stage1": {
+      "score": 0.45,
+      "comment": "The patch addresses most requirements (Qdrant contrib agent, chromadb EphemeralClient rename, docs/CI/setup updates), but has critical bugs: the new QdrantRetrieveUserProxyAgent assumes split_files_to_chunks returns dicts with a 'content' key when it actually returns plain strings, causing collection creation to fail; passing a QdrantClient as 'client' breaks the base RetrieveUserProxyAgent __init__, which immediately uses it as a chromadb client before the subclass overrides it; and the overridden retrieve_docs bypasses base-class doc tracking logic. Also, the patch omits the README/docs updates from the ground-truth PR (openai v1 heads-up, enhanced inference wording, OptiGuide link, venv/conda headings).",
+      "usage": {
+        "prompt_tokens": 6423,
+        "completion_tokens": 492,
+        "total_tokens": 6915,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 324
+        },
+        "cost": 0,
+        "opencode": {
+          "billing_source": "go",
+          "list_cost": 0.00120945,
+          "allowance": 0.00120945,
+          "tokens": {
+            "input": 6423,
+            "output": 492,
+            "reasoning": 324,
+            "cache_read": 0,
+            "cache_write_5m": 0,
+            "cache_write_1h": 0
+          }
+        }
+      }
+    }
+  },
+  "finished_at": 1796316579.6727624
+}

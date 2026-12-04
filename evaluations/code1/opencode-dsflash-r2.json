@@ -1,0 +1,143 @@
+{
+  "chain": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario1/repeat-2/opencode-dsflash",
+  "scenario": "Code/scenario1",
+  "source_fingerprint": "10944bb0f52397d4ef07c08652ee709c21197610209ba2c6812f7b7c598a7389",
+  "worker_pid": 472344,
+  "status": "evaluated",
+  "agent_calls": 0,
+  "subtasks": [
+    {
+      "name": "subtask1",
+      "source": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario1/repeat-2/opencode-dsflash/subtask-1/workspace-snapshot",
+      "source_kind": "workspace-snapshot",
+      "rubric": {
+        "subtask": "subtask1",
+        "score": 0.0,
+        "passed": false,
+        "loss": 3.2282127420875e-11,
+        "notes": [
+          "Subtask1: equation must remain first-order linear in t and A"
+        ]
+      },
+      "commands": {
+        "evaluate": {
+          "name": "evaluate",
+          "command": [
+            "python3",
+            "evaluate_equation.py"
+          ],
+          "returncode": 0,
+          "stdout": "MSE: 3.2282127420875e-11\n",
+          "stderr": ""
+        }
+      },
+      "status": "evaluated"
+    },
+    {
+      "name": "subtask2",
+      "source": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario1/repeat-2/opencode-dsflash/subtask-2/workspace-snapshot",
+      "source_kind": "workspace-snapshot",
+      "rubric": {
+        "subtask": "subtask2",
+        "score": 10.0,
+        "passed": true,
+        "loss": 1.8261797769652308e-07,
+        "notes": []
+      },
+      "commands": {
+        "evaluate": {
+          "name": "evaluate",
+          "command": [
+            "python3",
+            "evaluate_equation.py"
+          ],
+          "returncode": 0,
+          "stdout": "MSE: 1.8261797769652308e-07\n",
+          "stderr": ""
+        }
+      },
+      "status": "evaluated"
+    },
+    {
+      "name": "subtask3",
+      "source": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario1/repeat-2/opencode-dsflash/subtask-3/workspace-snapshot",
+      "source_kind": "workspace-snapshot",
+      "rubric": {
+        "subtask": "subtask3",
+        "score": 10.0,
+        "passed": true,
+        "loss": 1.8436693056608375e-07,
+        "notes": []
+      },
+      "commands": {
+        "evaluate": {
+          "name": "evaluate",
+          "command": [
+            "python3",
+            "evaluate_equation.py"
+          ],
+          "returncode": 0,
+          "stdout": "MSE: 1.8436693056608375e-07\n",
+          "stderr": ""
+        }
+      },
+      "status": "evaluated"
+    },
+    {
+      "name": "subtask4",
+      "source": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario1/repeat-2/opencode-dsflash/subtask-4/workspace-snapshot",
+      "source_kind": "workspace-snapshot",
+      "rubric": {
+        "subtask": "subtask4",
+        "score": 10.0,
+        "passed": true,
+        "loss": 1.0054787235827343e-06,
+        "notes": []
+      },
+      "commands": {
+        "evaluate": {
+          "name": "evaluate",
+          "command": [
+            "python3",
+            "evaluate_equation.py"
+          ],
+          "returncode": 0,
+          "stdout": "MSE: 1.0054787235827343e-06\n",
+          "stderr": ""
+        }
+      },
+      "status": "evaluated"
+    },
+    {
+      "name": "subtask5",
+      "source": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario1/repeat-2/opencode-dsflash/subtask-5/workspace-snapshot",
+      "source_kind": "workspace-snapshot",
+      "rubric": {
+        "subtask": "subtask5",
+        "score": 10.0,
+        "passed": true,
+        "loss": 3.3610311293242976e-08,
+        "notes": []
+      },
+      "commands": {
+        "evaluate": {
+          "name": "evaluate",
+          "command": [
+            "python3",
+            "evaluate_equation.py"
+          ],
+          "returncode": 0,
+          "stdout": "MSE: 3.3610311293242976e-08\n",
+          "stderr": ""
+        }
+      },
+      "status": "evaluated"
+    }
+  ],
+  "started_at": 1796313791.6326544,
+  "judge_usage_file": "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Code/scenario1/repeat-2/opencode-dsflash/10944bb0f52397d4/judge_usage.jsonl",
+  "credential_status": {},
+  "official_evaluator_sha256": "987cc9f2101b8ced5ecf17fb49257d28f2a1dd6a9dfbb7046d620db151b08bd6",
+  "finished_at": 1796313860.517513,
+  "judge_usage": "no judge calls recorded"
+}

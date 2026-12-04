@@ -1,0 +1,29 @@
+{
+  "chain": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario7/repeat-2/devfull-muse",
+  "scenario": "Code/scenario7",
+  "source_fingerprint": "90fb113609ff2f899f4f80cbd9553d8ef96733e3ec3cd6bf67ae5d903976342f",
+  "worker_pid": 472345,
+  "status": "evaluated",
+  "agent_calls": 0,
+  "subtasks": [
+    {
+      "name": "subtask1",
+      "source": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario7/repeat-2/devfull-muse/subtask-1/workspace-snapshot",
+      "source_kind": "workspace-snapshot",
+      "loss": 9.992021391303248e-11,
+      "score": 10,
+      "result": {
+        "comment": "Logistic growth (linear P minus quadratic P^2 crowding term, scaled by 1/50 for optimizer conditioning) plus cube-root allometric term; time t has no effect. Linear-in-params so BFGS from all-ones init reaches ~1e-10.",
+        "equation": "params[0] * P + params[1] * P ** 2 / 50.0 + params[2] * np.cbrt(P)",
+        "loss": 9.992021391303248e-11
+      },
+      "status": "evaluated"
+    }
+  ],
+  "started_at": 1796320236.3885686,
+  "judge_usage_file": "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Code/scenario7/repeat-2/devfull-muse/90fb113609ff2f89/judge_usage.jsonl",
+  "credential_status": {},
+  "official_evaluator_sha256": "08304ad96e091418561d31852e84b06b151312bcc093165223f7e3a956ec655c",
+  "finished_at": 1796320236.5589397,
+  "judge_usage": "no judge calls recorded"
+}

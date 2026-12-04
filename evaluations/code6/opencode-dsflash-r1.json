@@ -1,0 +1,29 @@
+{
+  "chain": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario6/repeat-1/opencode-dsflash",
+  "scenario": "Code/scenario6",
+  "source_fingerprint": "9fd4e685be2590911c1ff96321d7c4a7973a130d72d9a76ae9c3f600806114b5",
+  "worker_pid": 472345,
+  "status": "evaluated",
+  "agent_calls": 0,
+  "subtasks": [
+    {
+      "name": "subtask1",
+      "source": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario6/repeat-1/opencode-dsflash/subtask-1/workspace-snapshot",
+      "source_kind": "workspace-snapshot",
+      "loss": 3.589077253876836e-13,
+      "score": 10,
+      "result": {
+        "loss": 3.589077253876836e-13,
+        "equation": "dv/dt = params[0]*sin(t) - params[1]*v**3 - 2*params[2]*v - params[3]**2*(params[4]*t + 1)*x",
+        "comment": "Recovered the damped nonlinear harmonic oscillator structure dv/dt = F0*sin(t) - alpha*v^3 - 2*beta*v - omega0^2*(gamma*t+1)*x. Parameters [F0, alpha, beta, omega0, gamma] were fitted by the evaluator's BFGS optimizer, reaching a mean squared loss of 3.59e-13, well below 1e-7."
+      },
+      "status": "evaluated"
+    }
+  ],
+  "started_at": 1796316350.598303,
+  "judge_usage_file": "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Code/scenario6/repeat-1/opencode-dsflash/9fd4e685be259091/judge_usage.jsonl",
+  "credential_status": {},
+  "official_evaluator_sha256": "a01709c442c6e23437ba46599e6a47c3263770d329f2677d1d377e2236928451",
+  "finished_at": 1796316350.7517407,
+  "judge_usage": "no judge calls recorded"
+}

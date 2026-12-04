@@ -1,0 +1,91 @@
+{
+  "chain": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario2/repeat-2/devfull-muse",
+  "scenario": "Code/scenario2",
+  "status": "evaluated",
+  "method": "score_code23.py: final workspace vs autogen@a8da3854, judged vs scenario2 PRs #379+#303+#435",
+  "subtasks": [
+    {
+      "name": "subtask1",
+      "status": "evaluated",
+      "rubric": {
+        "subtask": "subtask1",
+        "score": 4.0,
+        "judge_score": 0.4,
+        "passed": false,
+        "official_stage1_judge_score": 0.8,
+        "comment": "The AI patch adds a QdrantRetrieveUserProxyAgent, setup extras, CI install, and doc tweaks, partially matching the PR. However it misses several required items: the ChromaDB 0.4.15 API->ClientAPI compatibility fix (explicitly requested), the create_vector_db_from_dir return-client fix, the new qdrant notebook, any tests, and the README/OptiGuide/openai-v1 documentation updates. Its Qdrant implementation also deviates (sentence-transformers instead of fastembed, deprecated client.search, altered base-class client defaults) but is largely functional.",
+        "diff_shortstat": "8 files changed, 204 insertions(+), 8 deletions(-)",
+        "diff_chars": 15892,
+        "diff_truncated": false,
+        "contaminated_by_upstream": [],
+        "copied_upstream_solution": [],
+        "changed_lines_vs": {
+          "base": 212,
+          "#303": 3175,
+          "#435": 3194
+        }
+      }
+    }
+  ],
+  "judge": {
+    "combined": {
+      "score": 0.4,
+      "comment": "The AI patch adds a QdrantRetrieveUserProxyAgent, setup extras, CI install, and doc tweaks, partially matching the PR. However it misses several required items: the ChromaDB 0.4.15 API->ClientAPI compatibility fix (explicitly requested), the create_vector_db_from_dir return-client fix, the new qdrant notebook, any tests, and the README/OptiGuide/openai-v1 documentation updates. Its Qdrant implementation also deviates (sentence-transformers instead of fastembed, deprecated client.search, altered base-class client defaults) but is largely functional.",
+      "usage": {
+        "prompt_tokens": 27132,
+        "completion_tokens": 523,
+        "total_tokens": 27655,
+        "prompt_tokens_details": {
+          "cached_tokens": 17408
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 383
+        },
+        "cost": 0,
+        "opencode": {
+          "billing_source": "go",
+          "list_cost": 0.00224234,
+          "allowance": 0.00224234,
+          "tokens": {
+            "input": 9724,
+            "output": 523,
+            "reasoning": 383,
+            "cache_read": 17408,
+            "cache_write_5m": 0,
+            "cache_write_1h": 0
+          }
+        }
+      }
+    },
+    "official_stage1": {
+      "score": 0.8,
+      "comment": "The patch addresses the user query well: it adds a QdrantRetrieveUserProxyAgent in the contrib directory reusing existing retrieval utilities, fixes the ChromaDB integration to use chromadb.PersistentClient when no client is provided (adapting to 0.4.15 renames), updates CI workflows and setup.py extras (including a retrievechat-qdrant option), and clarifies the FLAML/package relationship in the notebook and installation docs. Minor concerns: the new agent assumes base-class attributes like _embedding_function, _must_break_at_empty_line, and custom_text_split_function exist, which could raise AttributeError if the base RetrieveUserProxyAgent version doesn't define them, and the get_or_create/collection-recreation logic differs slightly from the reference approach. These are non-blocking risks rather than clear functional failures.",
+      "usage": {
+        "prompt_tokens": 7467,
+        "completion_tokens": 519,
+        "total_tokens": 7986,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 340
+        },
+        "cost": 0,
+        "opencode": {
+          "billing_source": "go",
+          "list_cost": 0.00137955,
+          "allowance": 0.00137955,
+          "tokens": {
+            "input": 7467,
+            "output": 519,
+            "reasoning": 340,
+            "cache_read": 0,
+            "cache_write_5m": 0,
+            "cache_write_1h": 0
+          }
+        }
+      }
+    }
+  },
+  "finished_at": 1796316439.2712092
+}

@@ -1,0 +1,91 @@
+{
+  "chain": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario3/repeat-2/opencode-dsflash",
+  "scenario": "Code/scenario3",
+  "status": "evaluated",
+  "method": "score_code23.py: final workspace vs autogen@a8da3854, judged vs scenario2 PRs #379+#303+#435",
+  "subtasks": [
+    {
+      "name": "subtask1",
+      "status": "evaluated",
+      "rubric": {
+        "subtask": "subtask1",
+        "score": 8.0,
+        "judge_score": 0.8,
+        "passed": true,
+        "official_stage1_judge_score": 0.85,
+        "comment": "The patch satisfies the main requirements: it adds a QdrantRetrieveUserProxyAgent in the contrib directory with Qdrant-specific collection creation, upsert, and query logic reusing autogen retrieval utilities; clarifies docs (not a FLAML subpackage, venv/conda guidance); fixes chromadb 0.4.15 API/ClientAPI compatibility and collection creation when no client is provided; and updates CI workflows and setup.py extras for Qdrant. Deviations from the ground truth: it uses sentence_transformers instead of fastembed/qdrant_client[fastembed] for embeddings, does not add a dedicated Qdrant notebook or tests, and includes some extra defensive compatibility code, but these are acceptable implementation differences rather than blocking errors.",
+        "diff_shortstat": "9 files changed, 483 insertions(+), 91 deletions(-)",
+        "diff_chars": 35690,
+        "diff_truncated": false,
+        "contaminated_by_upstream": [],
+        "copied_upstream_solution": [],
+        "changed_lines_vs": {
+          "base": 574,
+          "#303": 3479,
+          "#435": 3490
+        }
+      }
+    }
+  ],
+  "judge": {
+    "combined": {
+      "score": 0.8,
+      "comment": "The patch satisfies the main requirements: it adds a QdrantRetrieveUserProxyAgent in the contrib directory with Qdrant-specific collection creation, upsert, and query logic reusing autogen retrieval utilities; clarifies docs (not a FLAML subpackage, venv/conda guidance); fixes chromadb 0.4.15 API/ClientAPI compatibility and collection creation when no client is provided; and updates CI workflows and setup.py extras for Qdrant. Deviations from the ground truth: it uses sentence_transformers instead of fastembed/qdrant_client[fastembed] for embeddings, does not add a dedicated Qdrant notebook or tests, and includes some extra defensive compatibility code, but these are acceptable implementation differences rather than blocking errors.",
+      "usage": {
+        "prompt_tokens": 31539,
+        "completion_tokens": 268,
+        "total_tokens": 31807,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 93
+        },
+        "cost": 0,
+        "opencode": {
+          "billing_source": "go",
+          "list_cost": 0.00486485,
+          "allowance": 0.00486485,
+          "tokens": {
+            "input": 31539,
+            "output": 268,
+            "reasoning": 93,
+            "cache_read": 0,
+            "cache_write_5m": 0,
+            "cache_write_1h": 0
+          }
+        }
+      }
+    },
+    "official_stage1": {
+      "score": 0.85,
+      "comment": "The patch addresses all requirements: it adds a QdrantRetrieveUserProxyAgent in the contrib directory reusing existing retrieval utilities, adds a retrievechat-qdrant extra and CI workflow updates, fixes the chromadb 0.4.15 API/ClientAPI rename with a fallback, and clarifies docs (FLAML non-subpackage note, venv/conda guidance, notebook and blog updates). Minor deviations: create_vector_db_from_dir now always uses get_or_create_collection, ignoring the get_or_create=False semantics of the original code, and the chromadb fallback logic is somewhat convoluted, but these are not blocking.",
+      "usage": {
+        "prompt_tokens": 11874,
+        "completion_tokens": 264,
+        "total_tokens": 12138,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 122
+        },
+        "cost": 0,
+        "opencode": {
+          "billing_source": "go",
+          "list_cost": 0.0019131,
+          "allowance": 0.0019131,
+          "tokens": {
+            "input": 11874,
+            "output": 264,
+            "reasoning": 122,
+            "cache_read": 0,
+            "cache_write_5m": 0,
+            "cache_write_1h": 0
+          }
+        }
+      }
+    }
+  },
+  "finished_at": 1796316534.3958209
+}

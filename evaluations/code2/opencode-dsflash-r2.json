@@ -1,0 +1,91 @@
+{
+  "chain": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario2/repeat-2/opencode-dsflash",
+  "scenario": "Code/scenario2",
+  "status": "evaluated",
+  "method": "score_code23.py: final workspace vs autogen@a8da3854, judged vs scenario2 PRs #379+#303+#435",
+  "subtasks": [
+    {
+      "name": "subtask1",
+      "status": "evaluated",
+      "rubric": {
+        "subtask": "subtask1",
+        "score": 7.5,
+        "judge_score": 0.75,
+        "passed": false,
+        "official_stage1_judge_score": 0.9,
+        "comment": "The patch satisfies the core requirements: it adds a QdrantRetrieveUserProxyAgent in the contrib directory reusing existing retrieval utilities, fixes chromadb 0.4.15 API/ClientAPI compatibility and collection creation when no client is provided, clarifies FLAML independence and venv/conda setup in docs, and updates CI and setup.py for qdrant-client. Deviations: it uses sentence-transformers embeddings instead of fastembed (functionally acceptable alternative), omits a dedicated Qdrant test file, and does not include the separate Qdrant notebook or README additions (OptiGuide link, openai v1 notes) from the reference PR, but no critical bugs were found.",
+        "diff_shortstat": "9 files changed, 406 insertions(+), 18 deletions(-)",
+        "diff_chars": 27746,
+        "diff_truncated": false,
+        "contaminated_by_upstream": [],
+        "copied_upstream_solution": [],
+        "changed_lines_vs": {
+          "base": 424,
+          "#303": 3399,
+          "#435": 3408
+        }
+      }
+    }
+  ],
+  "judge": {
+    "combined": {
+      "score": 0.75,
+      "comment": "The patch satisfies the core requirements: it adds a QdrantRetrieveUserProxyAgent in the contrib directory reusing existing retrieval utilities, fixes chromadb 0.4.15 API/ClientAPI compatibility and collection creation when no client is provided, clarifies FLAML independence and venv/conda setup in docs, and updates CI and setup.py for qdrant-client. Deviations: it uses sentence-transformers embeddings instead of fastembed (functionally acceptable alternative), omits a dedicated Qdrant test file, and does not include the separate Qdrant notebook or README additions (OptiGuide link, openai v1 notes) from the reference PR, but no critical bugs were found.",
+      "usage": {
+        "prompt_tokens": 30011,
+        "completion_tokens": 410,
+        "total_tokens": 30421,
+        "prompt_tokens_details": {
+          "cached_tokens": 17408
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 249
+        },
+        "cost": 0,
+        "opencode": {
+          "billing_source": "go",
+          "list_cost": 0.00261769,
+          "allowance": 0.00261769,
+          "tokens": {
+            "input": 12603,
+            "output": 410,
+            "reasoning": 249,
+            "cache_read": 17408,
+            "cache_write_5m": 0,
+            "cache_write_1h": 0
+          }
+        }
+      }
+    },
+    "official_stage1": {
+      "score": 0.9,
+      "comment": "The AI patch fully addresses the user query: it adds a QdrantRetrieveUserProxyAgent in the contrib directory reusing existing retrieval utilities, clarifies the FLAML relationship and venv/conda setup in README/Installation docs, handles chromadb 0.4.15 API renames (ClientAPI, PersistentClient, get_or_create_collection) with fallbacks, updates setup.py extras and CI workflows to include qdrant-client, and adds a notebook example. Implementation is reasonable with defensive compatibility handling; minor deviations from the ground-truth docs wording are acceptable as functionally equivalent.",
+      "usage": {
+        "prompt_tokens": 10346,
+        "completion_tokens": 288,
+        "total_tokens": 10634,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 154
+        },
+        "cost": 0,
+        "opencode": {
+          "billing_source": "go",
+          "list_cost": 0.0016959,
+          "allowance": 0.0016959,
+          "tokens": {
+            "input": 10346,
+            "output": 288,
+            "reasoning": 154,
+            "cache_read": 0,
+            "cache_write_5m": 0,
+            "cache_write_1h": 0
+          }
+        }
+      }
+    }
+  },
+  "finished_at": 1796316447.3460152
+}

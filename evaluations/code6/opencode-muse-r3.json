@@ -1,0 +1,29 @@
+{
+  "chain": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario6/repeat-3/opencode-muse",
+  "scenario": "Code/scenario6",
+  "source_fingerprint": "10f8c6b03eaa38cb8431f9c166cb231bbc4dd6131ba36a6fcc498fcb8df668a5",
+  "worker_pid": 472345,
+  "status": "evaluated",
+  "agent_calls": 0,
+  "subtasks": [
+    {
+      "name": "subtask1",
+      "source": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario6/repeat-3/opencode-muse/subtask-1/workspace-snapshot",
+      "source_kind": "workspace-snapshot",
+      "loss": 6.327177033884539e-12,
+      "score": 10,
+      "result": {
+        "comment": "Recovered nonlinear oscillator: F0*sin(t)-alpha*v^3-2*beta*v-omega0^2*(gamma*t+1)*x expanded to sin(t), v^3, v, t*x, x linear-in-params form; BFGS MSE 6.3e-12",
+        "equation": "params[0]*sin(t) + params[1]*v**3 + params[2]*v + params[3]*t*x + params[4]*x with params=[0.71931555, -0.08582027, -1.91958709, -0.13984362, -1.73028385]",
+        "loss": 6.327177033884539e-12
+      },
+      "status": "evaluated"
+    }
+  ],
+  "started_at": 1796318713.5676143,
+  "judge_usage_file": "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Code/scenario6/repeat-3/opencode-muse/10f8c6b03eaa38cb/judge_usage.jsonl",
+  "credential_status": {},
+  "official_evaluator_sha256": "a01709c442c6e23437ba46599e6a47c3263770d329f2677d1d377e2236928451",
+  "finished_at": 1796318713.7396467,
+  "judge_usage": "no judge calls recorded"
+}

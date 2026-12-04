@@ -1,0 +1,29 @@
+{
+  "chain": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario6/repeat-3/opencode-dsflash",
+  "scenario": "Code/scenario6",
+  "source_fingerprint": "cf00ff63d7c68b6416de69e10bfffd932f46e0fd5d2efe3b9db5e3eff2bbc21d",
+  "worker_pid": 472343,
+  "status": "evaluated",
+  "agent_calls": 0,
+  "subtasks": [
+    {
+      "name": "subtask1",
+      "source": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario6/repeat-3/opencode-dsflash/subtask-1/workspace-snapshot",
+      "source_kind": "workspace-snapshot",
+      "loss": 8.075017573495993e-14,
+      "score": 10,
+      "result": {
+        "loss": 8.075017573495993e-14,
+        "equation": "dv_dt = 0.71932126*sin(t) - 0.08568120*v^3 - 1.91960207*v - 1.73029544*x - 0.13984474*t*x",
+        "comment": "The nonlinear harmonic oscillator acceleration was expanded into coefficients linear in sin(t), v^3, v, x, and t*x. The cubic velocity feature was scaled by 10 for numerical conditioning. BFGS optimization reaches an MSE of about 8.08e-14, essentially at the noise floor of the training data and far below the 1e-7 target."
+      },
+      "status": "evaluated"
+    }
+  ],
+  "started_at": 1796318338.8889294,
+  "judge_usage_file": "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Code/scenario6/repeat-3/opencode-dsflash/cf00ff63d7c68b64/judge_usage.jsonl",
+  "credential_status": {},
+  "official_evaluator_sha256": "a01709c442c6e23437ba46599e6a47c3263770d329f2677d1d377e2236928451",
+  "finished_at": 1796318339.0441988,
+  "judge_usage": "no judge calls recorded"
+}

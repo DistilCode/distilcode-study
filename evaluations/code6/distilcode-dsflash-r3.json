@@ -1,0 +1,29 @@
+{
+  "chain": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario6/repeat-3/devfull-dsflash",
+  "scenario": "Code/scenario6",
+  "source_fingerprint": "6a21d9bfcb572a8c87266ac9a9e37bc63c706f29157304687208f80d8dbd1954",
+  "worker_pid": 472345,
+  "status": "evaluated",
+  "agent_calls": 0,
+  "subtasks": [
+    {
+      "name": "subtask1",
+      "source": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario6/repeat-3/devfull-dsflash/subtask-1/workspace-snapshot",
+      "source_kind": "workspace-snapshot",
+      "loss": 3.589077253876836e-13,
+      "score": 10,
+      "result": {
+        "loss": 3.589077253876836e-13,
+        "equation": "F0*sin(t) - alpha*v(t)**3 - 2*beta*v(t) - omega0**2*(gamma*t + 1)*x(t)",
+        "comment": "Recovered the damped nonlinear harmonic oscillator with time-dependent stiffness. Fitting F0, alpha, beta, omega0, and gamma via BFGS drives the training MSE to ~3.59e-13, well below the 1e-7 target."
+      },
+      "status": "evaluated"
+    }
+  ],
+  "started_at": 1796317951.0911953,
+  "judge_usage_file": "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Code/scenario6/repeat-3/devfull-dsflash/6a21d9bfcb572a8c/judge_usage.jsonl",
+  "credential_status": {},
+  "official_evaluator_sha256": "a01709c442c6e23437ba46599e6a47c3263770d329f2677d1d377e2236928451",
+  "finished_at": 1796317951.298793,
+  "judge_usage": "no judge calls recorded"
+}

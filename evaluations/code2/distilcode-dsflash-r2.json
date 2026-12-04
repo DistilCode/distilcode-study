@@ -1,0 +1,91 @@
+{
+  "chain": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario2/repeat-2/devfull-dsflash",
+  "scenario": "Code/scenario2",
+  "status": "evaluated",
+  "method": "score_code23.py: final workspace vs autogen@a8da3854, judged vs scenario2 PRs #379+#303+#435",
+  "subtasks": [
+    {
+      "name": "subtask1",
+      "status": "evaluated",
+      "rubric": {
+        "subtask": "subtask1",
+        "score": 6.5,
+        "judge_score": 0.65,
+        "passed": false,
+        "official_stage1_judge_score": 0.9,
+        "comment": "The patch satisfies the core requirements: it adds a QdrantRetrieveUserProxyAgent in the contrib directory with Qdrant-specific create/query logic reusing existing retrieval utilities, fixes the chromadb 0.4.15 API rename (ClientAPI fallback) and improves default client creation, updates setup.py extras and CI workflows for Qdrant, and clarifies docs (FLAML non-subpackage note, venv/conda guidance, blog example updated to use the built-in agent). However, it omits several ground-truth elements: no new Qdrant notebook, no test file for the Qdrant integration (CI is updated but nothing new is validated), and it does not include the README/website updates such as OptiGuide links, 'enhanced LLM inference' rewording, or the pyautogen v0.2/openai v1 notes. The Qdrant implementation uses sentence-transformers instead of fastembed, which is a functionally acceptable alternative, though the missing tests and notebook are notable gaps.",
+        "diff_shortstat": "9 files changed, 237 insertions(+), 85 deletions(-)",
+        "diff_chars": 21976,
+        "diff_truncated": false,
+        "contaminated_by_upstream": [],
+        "copied_upstream_solution": [],
+        "changed_lines_vs": {
+          "base": 322,
+          "#303": 3309,
+          "#435": 3326
+        }
+      }
+    }
+  ],
+  "judge": {
+    "combined": {
+      "score": 0.65,
+      "comment": "The patch satisfies the core requirements: it adds a QdrantRetrieveUserProxyAgent in the contrib directory with Qdrant-specific create/query logic reusing existing retrieval utilities, fixes the chromadb 0.4.15 API rename (ClientAPI fallback) and improves default client creation, updates setup.py extras and CI workflows for Qdrant, and clarifies docs (FLAML non-subpackage note, venv/conda guidance, blog example updated to use the built-in agent). However, it omits several ground-truth elements: no new Qdrant notebook, no test file for the Qdrant integration (CI is updated but nothing new is validated), and it does not include the README/website updates such as OptiGuide links, 'enhanced LLM inference' rewording, or the pyautogen v0.2/openai v1 notes. The Qdrant implementation uses sentence-transformers instead of fastembed, which is a functionally acceptable alternative, though the missing tests and notebook are notable gaps.",
+      "usage": {
+        "prompt_tokens": 28409,
+        "completion_tokens": 590,
+        "total_tokens": 28999,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 358
+        },
+        "cost": 0,
+        "opencode": {
+          "billing_source": "go",
+          "list_cost": 0.00455635,
+          "allowance": 0.00455635,
+          "tokens": {
+            "input": 28409,
+            "output": 590,
+            "reasoning": 358,
+            "cache_read": 0,
+            "cache_write_5m": 0,
+            "cache_write_1h": 0
+          }
+        }
+      }
+    },
+    "official_stage1": {
+      "score": 0.9,
+      "comment": "The patch satisfies all stated requirements: it adds a QdrantRetrieveUserProxyAgent in the contrib directory reusing existing retrieval utilities, fixes chromadb 0.4.15 compatibility (ClientAPI fallback and get_or_create_collection logic with a PersistentClient default), updates CI workflows and setup.py extras for qdrant-client, and clarifies docs/notebook that AutoGen is not a FLAML subpackage with venv/conda guidance. Implementation looks functionally sound with sensible fallbacks for older qdrant-client APIs; only minor stylistic deviations from the reference docs wording.",
+      "usage": {
+        "prompt_tokens": 8744,
+        "completion_tokens": 307,
+        "total_tokens": 9051,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 174
+        },
+        "cost": 0,
+        "opencode": {
+          "billing_source": "go",
+          "list_cost": 0.0014651,
+          "allowance": 0.0014651,
+          "tokens": {
+            "input": 8744,
+            "output": 307,
+            "reasoning": 174,
+            "cache_read": 0,
+            "cache_write_5m": 0,
+            "cache_write_1h": 0
+          }
+        }
+      }
+    }
+  },
+  "finished_at": 1796316426.7317
+}

@@ -1,0 +1,91 @@
+{
+  "chain": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario3/repeat-1/devfull-muse",
+  "scenario": "Code/scenario3",
+  "status": "evaluated",
+  "method": "score_code23.py: final workspace vs autogen@a8da3854, judged vs scenario2 PRs #379+#303+#435",
+  "subtasks": [
+    {
+      "name": "subtask1",
+      "status": "evaluated",
+      "rubric": {
+        "subtask": "subtask1",
+        "score": 3.0,
+        "judge_score": 0.3,
+        "passed": false,
+        "official_stage1_judge_score": 0.8,
+        "comment": "The patch adds a QdrantRetrieveUserProxyAgent, updates setup.py, CI, and docs, but has critical bugs: _create_collection passes a file path to split_files_to_chunks (which expects file contents) and indexes chunks as dicts (c['content']) when they are plain strings, causing runtime TypeErrors. It also omits the required ChromaDB 0.4.15 API/ClientAPI compatibility fix, the create_vector_db_from_dir client-return fix, the new Qdrant notebook, and any tests, so several explicit requirements are unmet.",
+        "diff_shortstat": "10 files changed, 144 insertions(+), 16 deletions(-)",
+        "diff_chars": 15505,
+        "diff_truncated": false,
+        "contaminated_by_upstream": [],
+        "copied_upstream_solution": [],
+        "changed_lines_vs": {
+          "base": 160,
+          "#303": 3157,
+          "#435": 3172
+        }
+      }
+    }
+  ],
+  "judge": {
+    "combined": {
+      "score": 0.3,
+      "comment": "The patch adds a QdrantRetrieveUserProxyAgent, updates setup.py, CI, and docs, but has critical bugs: _create_collection passes a file path to split_files_to_chunks (which expects file contents) and indexes chunks as dicts (c['content']) when they are plain strings, causing runtime TypeErrors. It also omits the required ChromaDB 0.4.15 API/ClientAPI compatibility fix, the create_vector_db_from_dir client-return fix, the new Qdrant notebook, and any tests, so several explicit requirements are unmet.",
+      "usage": {
+        "prompt_tokens": 26968,
+        "completion_tokens": 478,
+        "total_tokens": 27446,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 340
+        },
+        "cost": 0,
+        "opencode": {
+          "billing_source": "go",
+          "list_cost": 0.0042842,
+          "allowance": 0.0042842,
+          "tokens": {
+            "input": 26968,
+            "output": 478,
+            "reasoning": 340,
+            "cache_read": 0,
+            "cache_write_5m": 0,
+            "cache_write_1h": 0
+          }
+        }
+      }
+    },
+    "official_stage1": {
+      "score": 0.8,
+      "comment": "The patch addresses the user query well: it adds a QdrantRetrieveUserProxyAgent in the contrib directory, updates chromadb usage (EphemeralClient/PersistentClient) for 0.4.15 compatibility, clarifies FLAML independence and venv/conda setup in docs, updates the RetrieveChat notebook, and adds qdrant-client[fastembed] to setup.py and CI. Minor concerns: the Qdrant agent assumes split_files_to_chunks returns dicts with a 'content' key (may be plain strings depending on version), and its retrieve_docs logic differs slightly from the base class, but these are not clearly blocking.",
+      "usage": {
+        "prompt_tokens": 7303,
+        "completion_tokens": 339,
+        "total_tokens": 7642,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 194
+        },
+        "cost": 0,
+        "opencode": {
+          "billing_source": "go",
+          "list_cost": 0.00126495,
+          "allowance": 0.00126495,
+          "tokens": {
+            "input": 7303,
+            "output": 339,
+            "reasoning": 194,
+            "cache_read": 0,
+            "cache_write_5m": 0,
+            "cache_write_1h": 0
+          }
+        }
+      }
+    }
+  },
+  "finished_at": 1796316500.593318
+}

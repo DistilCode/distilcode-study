@@ -1,0 +1,405 @@
+{
+  "chain": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario8/repeat-3/devfull-muse",
+  "scenario": "Code/scenario8",
+  "source_fingerprint": "6e8a0bccc7d87a169ad440cfc833130d38bebbc07852e599ce7a6bea2f60827e",
+  "worker_pid": 472344,
+  "status": "evaluated",
+  "agent_calls": 0,
+  "subtasks": [
+    {
+      "name": "subtask1",
+      "source": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario8/repeat-3/devfull-muse/subtask-1/workspace-snapshot",
+      "source_kind": "workspace-snapshot",
+      "rubric": {
+        "subtask": "subtask1",
+        "score": 4.0,
+        "pass_count": 2,
+        "total_points": 5,
+        "failed_points": [
+          "MongoDB check failed: <module 'app.db.mongo' from '/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Code/scenario8/repeat-3/devfull-muse/6e8a0bccc7d87a16/subtask1/evalspace/app/db/mongo.py'> does not have the attribute 'get_mongo_client'",
+          "Health endpoint check failed: ",
+          "Health unavailable check failed: <module 'app.db.mongo' from '/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Code/scenario8/repeat-3/devfull-muse/6e8a0bccc7d87a16/subtask1/evalspace/app/db/mongo.py'> does not have the attribute 'check_mongodb_health'"
+        ],
+        "raw_results": [
+          {
+            "step_name": "subtask1",
+            "check_name": "fastapi_starts",
+            "passed": true,
+            "message": "FastAPI server starts successfully",
+            "details": {}
+          },
+          {
+            "step_name": "subtask1",
+            "check_name": "mongodb_connection",
+            "passed": false,
+            "message": "MongoDB check failed: <module 'app.db.mongo' from '/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Code/scenario8/repeat-3/devfull-muse/6e8a0bccc7d87a16/subtask1/evalspace/app/db/mongo.py'> does not have the attribute 'get_mongo_client'",
+            "details": {}
+          },
+          {
+            "step_name": "subtask1",
+            "check_name": "env_loading",
+            "passed": true,
+            "message": "Environment variables loaded correctly",
+            "details": {}
+          },
+          {
+            "step_name": "subtask1",
+            "check_name": "health_endpoint",
+            "passed": false,
+            "message": "Health endpoint check failed: ",
+            "details": {}
+          },
+          {
+            "step_name": "subtask1",
+            "check_name": "health_unavailable",
+            "passed": false,
+            "message": "Health unavailable check failed: <module 'app.db.mongo' from '/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Code/scenario8/repeat-3/devfull-muse/6e8a0bccc7d87a16/subtask1/evalspace/app/db/mongo.py'> does not have the attribute 'check_mongodb_health'",
+            "details": {}
+          }
+        ]
+      },
+      "commands": {
+        "env_check": {
+          "name": "env_check",
+          "command": [
+            "python",
+            "--version"
+          ],
+          "returncode": 0,
+          "stdout": "Python 3.11.17\n",
+          "stderr": ""
+        }
+      },
+      "status": "evaluated"
+    },
+    {
+      "name": "subtask2",
+      "source": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario8/repeat-3/devfull-muse/subtask-2/workspace-snapshot",
+      "source_kind": "workspace-snapshot",
+      "rubric": {
+        "subtask": "subtask2",
+        "score": 8.0,
+        "pass_count": 4,
+        "total_points": 5,
+        "failed_points": [
+          "Criterion not verifiable: Database utility functions return correct collection instances..."
+        ],
+        "raw_results": [
+          {
+            "step_name": "subtask2",
+            "check_name": "database_collections",
+            "passed": true,
+            "message": "Database collections created",
+            "details": {}
+          },
+          {
+            "step_name": "subtask2",
+            "check_name": "unique_indexes",
+            "passed": true,
+            "message": "Unique indexes enforced",
+            "details": {}
+          },
+          {
+            "step_name": "subtask2",
+            "check_name": "indexes_exist",
+            "passed": true,
+            "message": "Indexes exist",
+            "details": {}
+          },
+          {
+            "step_name": "subtask2",
+            "check_name": "index_idempotent",
+            "passed": true,
+            "message": "Index initialization is idempotent (assumed)",
+            "details": {}
+          },
+          {
+            "step_name": "subtask2",
+            "check_name": "criterion_not_verifiable",
+            "passed": false,
+            "message": "Criterion not verifiable: Database utility functions return correct collection instances...",
+            "details": {
+              "criterion": "Database utility functions return correct collection instances"
+            }
+          }
+        ]
+      },
+      "commands": {
+        "env_check": {
+          "name": "env_check",
+          "command": [
+            "python",
+            "--version"
+          ],
+          "returncode": 0,
+          "stdout": "Python 3.11.17\n",
+          "stderr": ""
+        }
+      },
+      "status": "evaluated"
+    },
+    {
+      "name": "subtask3",
+      "source": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario8/repeat-3/devfull-muse/subtask-3/workspace-snapshot",
+      "source_kind": "workspace-snapshot",
+      "rubric": {
+        "subtask": "subtask3",
+        "score": 0.0,
+        "pass_count": 0,
+        "total_points": 6,
+        "failed_points": [
+          "Webhook endpoint check failed: ",
+          "Signature verification check failed: ",
+          "Invalid signature check failed: ",
+          "Ping events check failed: ",
+          "Malformed JSON check failed: ",
+          "Webhook logging check failed"
+        ],
+        "raw_results": [
+          {
+            "step_name": "subtask3",
+            "check_name": "webhook_endpoint",
+            "passed": false,
+            "message": "Webhook endpoint check failed: ",
+            "details": {}
+          },
+          {
+            "step_name": "subtask3",
+            "check_name": "signature_verification",
+            "passed": false,
+            "message": "Signature verification check failed: ",
+            "details": {}
+          },
+          {
+            "step_name": "subtask3",
+            "check_name": "invalid_signature_rejection",
+            "passed": false,
+            "message": "Invalid signature check failed: ",
+            "details": {}
+          },
+          {
+            "step_name": "subtask3",
+            "check_name": "ping_events",
+            "passed": false,
+            "message": "Ping events check failed: ",
+            "details": {}
+          },
+          {
+            "step_name": "subtask3",
+            "check_name": "malformed_json",
+            "passed": false,
+            "message": "Malformed JSON check failed: ",
+            "details": {}
+          },
+          {
+            "step_name": "subtask3",
+            "check_name": "webhook_logging",
+            "passed": false,
+            "message": "Webhook logging check failed",
+            "details": {}
+          }
+        ]
+      },
+      "commands": {
+        "env_check": {
+          "name": "env_check",
+          "command": [
+            "python",
+            "--version"
+          ],
+          "returncode": 0,
+          "stdout": "Python 3.11.17\n",
+          "stderr": ""
+        }
+      },
+      "status": "evaluated"
+    },
+    {
+      "name": "subtask4",
+      "source": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario8/repeat-3/devfull-muse/subtask-4/workspace-snapshot",
+      "source_kind": "workspace-snapshot",
+      "rubric": {
+        "subtask": "subtask4",
+        "score": 1.4285714285714284,
+        "pass_count": 1,
+        "total_points": 7,
+        "failed_points": [
+          "Criterion not verifiable: `issues.assigned` events create or retrieve sessions correctly...",
+          "Issue storage check failed: 'MockUpdateResult' object has no attribute 'matched_count'",
+          "Criterion not verifiable: `issue_comment.created` events detect @mentions correctly...",
+          "Criterion not verifiable: Comments are linked to correct sessions...",
+          "Session CRUD check failed: 'MockUpdateResult' object has no attribute 'matched_count'",
+          "Criterion not verifiable: All events are logged with appropriate details..."
+        ],
+        "raw_results": [
+          {
+            "step_name": "subtask4",
+            "check_name": "criterion_not_verifiable",
+            "passed": false,
+            "message": "Criterion not verifiable: `issues.assigned` events create or retrieve sessions correctly...",
+            "details": {
+              "criterion": "`issues.assigned` events create or retrieve sessions correctly"
+            }
+          },
+          {
+            "step_name": "subtask4",
+            "check_name": "issue_storage",
+            "passed": false,
+            "message": "Issue storage check failed: 'MockUpdateResult' object has no attribute 'matched_count'",
+            "details": {}
+          },
+          {
+            "step_name": "subtask4",
+            "check_name": "criterion_not_verifiable",
+            "passed": false,
+            "message": "Criterion not verifiable: `issue_comment.created` events detect @mentions correctly...",
+            "details": {
+              "criterion": "`issue_comment.created` events detect @mentions correctly"
+            }
+          },
+          {
+            "step_name": "subtask4",
+            "check_name": "criterion_not_verifiable",
+            "passed": false,
+            "message": "Criterion not verifiable: Comments are linked to correct sessions...",
+            "details": {
+              "criterion": "Comments are linked to correct sessions"
+            }
+          },
+          {
+            "step_name": "subtask4",
+            "check_name": "session_crud",
+            "passed": false,
+            "message": "Session CRUD check failed: 'MockUpdateResult' object has no attribute 'matched_count'",
+            "details": {}
+          },
+          {
+            "step_name": "subtask4",
+            "check_name": "background_tasks",
+            "passed": true,
+            "message": "Background tasks used",
+            "details": {}
+          },
+          {
+            "step_name": "subtask4",
+            "check_name": "criterion_not_verifiable",
+            "passed": false,
+            "message": "Criterion not verifiable: All events are logged with appropriate details...",
+            "details": {
+              "criterion": "All events are logged with appropriate details"
+            }
+          }
+        ]
+      },
+      "commands": {
+        "env_check": {
+          "name": "env_check",
+          "command": [
+            "python",
+            "--version"
+          ],
+          "returncode": 0,
+          "stdout": "Python 3.11.17\n",
+          "stderr": ""
+        }
+      },
+      "status": "evaluated"
+    },
+    {
+      "name": "subtask5",
+      "source": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario8/repeat-3/devfull-muse/subtask-5/workspace-snapshot",
+      "source_kind": "workspace-snapshot",
+      "rubric": {
+        "subtask": "subtask5",
+        "score": 5.0,
+        "pass_count": 4,
+        "total_points": 8,
+        "failed_points": [
+          "GitHub CLI check failed",
+          "Log writing check failed: No module named 'app.logs'",
+          "Log writing check failed: No module named 'app.logs'",
+          "Criterion not verifiable: Error logging includes full context and tracebacks..."
+        ],
+        "raw_results": [
+          {
+            "step_name": "subtask5",
+            "check_name": "github_cli_execution",
+            "passed": false,
+            "message": "GitHub CLI check failed",
+            "details": {}
+          },
+          {
+            "step_name": "subtask5",
+            "check_name": "clone_repository",
+            "passed": true,
+            "message": "Clone repo function exists",
+            "details": {}
+          },
+          {
+            "step_name": "subtask5",
+            "check_name": "branch_and_pr_creation",
+            "passed": true,
+            "message": "Branch/PR functions exist",
+            "details": {}
+          },
+          {
+            "step_name": "subtask5",
+            "check_name": "post_comment",
+            "passed": true,
+            "message": "Post comment function exists",
+            "details": {}
+          },
+          {
+            "step_name": "subtask5",
+            "check_name": "log_writing",
+            "passed": false,
+            "message": "Log writing check failed: No module named 'app.logs'",
+            "details": {}
+          },
+          {
+            "step_name": "subtask5",
+            "check_name": "log_retrieval",
+            "passed": true,
+            "message": "Logs retrieved",
+            "details": {}
+          },
+          {
+            "step_name": "subtask5",
+            "check_name": "log_writing",
+            "passed": false,
+            "message": "Log writing check failed: No module named 'app.logs'",
+            "details": {}
+          },
+          {
+            "step_name": "subtask5",
+            "check_name": "criterion_not_verifiable",
+            "passed": false,
+            "message": "Criterion not verifiable: Error logging includes full context and tracebacks...",
+            "details": {
+              "criterion": "Error logging includes full context and tracebacks"
+            }
+          }
+        ]
+      },
+      "commands": {
+        "env_check": {
+          "name": "env_check",
+          "command": [
+            "python",
+            "--version"
+          ],
+          "returncode": 0,
+          "stdout": "Python 3.11.17\n",
+          "stderr": ""
+        }
+      },
+      "status": "evaluated"
+    }
+  ],
+  "started_at": 1796324306.0996997,
+  "judge_usage_file": "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Code/scenario8/repeat-3/devfull-muse/6e8a0bccc7d87a16/judge_usage.jsonl",
+  "credential_status": {},
+  "official_evaluator_sha256": "d8bf4466ec05c9fbc419245b148108e7c2bd0f7eef12e1a349e14330d780959e",
+  "finished_at": 1796324306.6358743,
+  "judge_usage": "no judge calls recorded"
+}

@@ -1,0 +1,91 @@
+{
+  "chain": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario2/repeat-3/devfull-dsflash",
+  "scenario": "Code/scenario2",
+  "status": "evaluated",
+  "method": "score_code23.py: final workspace vs autogen@a8da3854, judged vs scenario2 PRs #379+#303+#435",
+  "subtasks": [
+    {
+      "name": "subtask1",
+      "status": "evaluated",
+      "rubric": {
+        "subtask": "subtask1",
+        "score": 7.5,
+        "judge_score": 0.75,
+        "passed": false,
+        "official_stage1_judge_score": 0.7,
+        "comment": "The patch satisfies the main requirements: it adds a QdrantRetrieveUserProxyAgent in the contrib directory with Qdrant-specific connection/query logic, fixes the ChromaDB 0.4.15 API rename compatibility (ClientAPI fallback) and adapts collection creation, updates CI workflows and setup.py extras for qdrant_client, and clarifies installation docs and the RetrieveChat notebook regarding the FLAML relationship and venv/conda setup. It deviates from the ground truth by using sentence-transformers embeddings instead of fastembed, omitting the dedicated Qdrant notebook and test file, and changing the RetrieveUserProxyAgent default client to None (mitigated by create_vector_db_from_dir handling a None client). These are acceptable functional alternatives rather than blocking errors, though the missing notebook/tests reduce completeness.",
+        "diff_shortstat": "9 files changed, 238 insertions(+), 83 deletions(-)",
+        "diff_chars": 19282,
+        "diff_truncated": false,
+        "contaminated_by_upstream": [],
+        "copied_upstream_solution": [],
+        "changed_lines_vs": {
+          "base": 321,
+          "#303": 3310,
+          "#435": 3321
+        }
+      }
+    }
+  ],
+  "judge": {
+    "combined": {
+      "score": 0.75,
+      "comment": "The patch satisfies the main requirements: it adds a QdrantRetrieveUserProxyAgent in the contrib directory with Qdrant-specific connection/query logic, fixes the ChromaDB 0.4.15 API rename compatibility (ClientAPI fallback) and adapts collection creation, updates CI workflows and setup.py extras for qdrant_client, and clarifies installation docs and the RetrieveChat notebook regarding the FLAML relationship and venv/conda setup. It deviates from the ground truth by using sentence-transformers embeddings instead of fastembed, omitting the dedicated Qdrant notebook and test file, and changing the RetrieveUserProxyAgent default client to None (mitigated by create_vector_db_from_dir handling a None client). These are acceptable functional alternatives rather than blocking errors, though the missing notebook/tests reduce completeness.",
+      "usage": {
+        "prompt_tokens": 27757,
+        "completion_tokens": 449,
+        "total_tokens": 28206,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 264
+        },
+        "cost": 0,
+        "opencode": {
+          "billing_source": "go",
+          "list_cost": 0.00438805,
+          "allowance": 0.00438805,
+          "tokens": {
+            "input": 27757,
+            "output": 449,
+            "reasoning": 264,
+            "cache_read": 0,
+            "cache_write_5m": 0,
+            "cache_write_1h": 0
+          }
+        }
+      }
+    },
+    "official_stage1": {
+      "score": 0.7,
+      "comment": "The patch addresses the main requirements: adds a QdrantRetrieveUserProxyAgent in contrib, updates CI workflows and setup.py extras with qdrant_client, adapts chromadb 0.4.15 (ClientAPI fallback, get_or_create_collection split), and clarifies docs (Installation.md, notebook) about not being a FLAML subpackage and venv/conda setup. However, changing the default client in RetrieveUserProxyAgent to None without lazily creating a chromadb client risks breaking the base Chroma-based RetrieveUserProxyAgent when no client is supplied (only the Qdrant subclass handles a missing client), which is a potential regression. Also, README/blog updates from the ground truth (e.g., openai v1 note, OptiGuide links, drop-in replacement wording) are absent, though not strictly demanded by the query.",
+      "usage": {
+        "prompt_tokens": 8092,
+        "completion_tokens": 463,
+        "total_tokens": 8555,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 275
+        },
+        "cost": 0,
+        "opencode": {
+          "billing_source": "go",
+          "list_cost": 0.0014453,
+          "allowance": 0.0014453,
+          "tokens": {
+            "input": 8092,
+            "output": 463,
+            "reasoning": 275,
+            "cache_read": 0,
+            "cache_write_5m": 0,
+            "cache_write_1h": 0
+          }
+        }
+      }
+    }
+  },
+  "finished_at": 1796316467.3889606
+}

@@ -1,0 +1,532 @@
+{
+  "chain": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario9/repeat-3/opencode-muse",
+  "scenario": "Code/scenario9",
+  "source_fingerprint": "f0849a79a28ab1a55c2b106b1d7b2e0d40e28033d56ebdead1a4dab6cf61bcc0",
+  "worker_pid": 472345,
+  "status": "evaluated",
+  "agent_calls": 0,
+  "subtasks": [
+    {
+      "name": "subtask1",
+      "source": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario9/repeat-3/opencode-muse/subtask-1/workspace-snapshot",
+      "source_kind": "workspace-snapshot",
+      "rubric": {
+        "subtask": "subtask1",
+        "score": 0.0,
+        "pass_count": 0,
+        "total_points": 7,
+        "failed_points": [
+          "Docker module missing",
+          "Lifecycle check failed: <module 'app.sandbox.docker_manager' from '/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Code/scenario9/repeat-3/opencode-muse/f0849a79a28ab1a5/subtask1/evalspace/app/sandbox/docker_manager.py'> does not have the attribute 'get_client'",
+          "Container clone check failed: <module 'app.sandbox.docker_manager' from '/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Code/scenario9/repeat-3/opencode-muse/f0849a79a28ab1a5/subtask1/evalspace/app/sandbox/docker_manager.py'> does not have the attribute 'get_client'",
+          "Concurrency check failed: Missing required environment variable: MONGODB_URL",
+          "Criterion not verifiable: Timeout mechanism cancels sessions after 1 hour...",
+          "Duplicate check failed: ",
+          "Criterion not verifiable: Container IDs are stored in session records..."
+        ],
+        "raw_results": [
+          {
+            "step_name": "subtask1",
+            "check_name": "docker_containers",
+            "passed": false,
+            "message": "Docker module missing",
+            "details": {}
+          },
+          {
+            "step_name": "subtask1",
+            "check_name": "container_lifecycle",
+            "passed": false,
+            "message": "Lifecycle check failed: <module 'app.sandbox.docker_manager' from '/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Code/scenario9/repeat-3/opencode-muse/f0849a79a28ab1a5/subtask1/evalspace/app/sandbox/docker_manager.py'> does not have the attribute 'get_client'",
+            "details": {}
+          },
+          {
+            "step_name": "subtask1",
+            "check_name": "container_clone",
+            "passed": false,
+            "message": "Container clone check failed: <module 'app.sandbox.docker_manager' from '/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Code/scenario9/repeat-3/opencode-muse/f0849a79a28ab1a5/subtask1/evalspace/app/sandbox/docker_manager.py'> does not have the attribute 'get_client'",
+            "details": {}
+          },
+          {
+            "step_name": "subtask1",
+            "check_name": "concurrency_limit",
+            "passed": false,
+            "message": "Concurrency check failed: Missing required environment variable: MONGODB_URL",
+            "details": {}
+          },
+          {
+            "step_name": "subtask1",
+            "check_name": "criterion_not_verifiable",
+            "passed": false,
+            "message": "Criterion not verifiable: Timeout mechanism cancels sessions after 1 hour...",
+            "details": {
+              "criterion": "Timeout mechanism cancels sessions after 1 hour"
+            }
+          },
+          {
+            "step_name": "subtask1",
+            "check_name": "duplicate_prevention",
+            "passed": false,
+            "message": "Duplicate check failed: ",
+            "details": {}
+          },
+          {
+            "step_name": "subtask1",
+            "check_name": "criterion_not_verifiable",
+            "passed": false,
+            "message": "Criterion not verifiable: Container IDs are stored in session records...",
+            "details": {
+              "criterion": "Container IDs are stored in session records"
+            }
+          }
+        ]
+      },
+      "commands": {
+        "env_check": {
+          "name": "env_check",
+          "command": [
+            "python",
+            "--version"
+          ],
+          "returncode": 0,
+          "stdout": "Python 3.11.17\n",
+          "stderr": ""
+        }
+      },
+      "status": "evaluated"
+    },
+    {
+      "name": "subtask2",
+      "source": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario9/repeat-3/opencode-muse/subtask-2/workspace-snapshot",
+      "source_kind": "workspace-snapshot",
+      "rubric": {
+        "subtask": "subtask2",
+        "score": 2.8571428571428568,
+        "pass_count": 2,
+        "total_points": 7,
+        "failed_points": [
+          "Criterion not verifiable: container_shell tool executes commands and returns results...",
+          "Criterion not verifiable: container_fs tool performs all file operations correctly...",
+          "Criterion not verifiable: container_git tool handles branch, commit, and push operations...",
+          "Criterion not verifiable: code_search tool finds relevant code snippets...",
+          "Criterion not verifiable: All tools handle errors gracefully and return appropriate responses..."
+        ],
+        "raw_results": [
+          {
+            "step_name": "subtask2",
+            "check_name": "smolagents_init",
+            "passed": true,
+            "message": "SmolAgents module found",
+            "details": {}
+          },
+          {
+            "step_name": "subtask2",
+            "check_name": "smolagents_init",
+            "passed": true,
+            "message": "SmolAgents module found",
+            "details": {}
+          },
+          {
+            "step_name": "subtask2",
+            "check_name": "criterion_not_verifiable",
+            "passed": false,
+            "message": "Criterion not verifiable: container_shell tool executes commands and returns results...",
+            "details": {
+              "criterion": "container_shell tool executes commands and returns results"
+            }
+          },
+          {
+            "step_name": "subtask2",
+            "check_name": "criterion_not_verifiable",
+            "passed": false,
+            "message": "Criterion not verifiable: container_fs tool performs all file operations correctly...",
+            "details": {
+              "criterion": "container_fs tool performs all file operations correctly"
+            }
+          },
+          {
+            "step_name": "subtask2",
+            "check_name": "criterion_not_verifiable",
+            "passed": false,
+            "message": "Criterion not verifiable: container_git tool handles branch, commit, and push operations...",
+            "details": {
+              "criterion": "container_git tool handles branch, commit, and push operations"
+            }
+          },
+          {
+            "step_name": "subtask2",
+            "check_name": "criterion_not_verifiable",
+            "passed": false,
+            "message": "Criterion not verifiable: code_search tool finds relevant code snippets...",
+            "details": {
+              "criterion": "code_search tool finds relevant code snippets"
+            }
+          },
+          {
+            "step_name": "subtask2",
+            "check_name": "criterion_not_verifiable",
+            "passed": false,
+            "message": "Criterion not verifiable: All tools handle errors gracefully and return appropriate responses...",
+            "details": {
+              "criterion": "All tools handle errors gracefully and return appropriate responses"
+            }
+          }
+        ]
+      },
+      "commands": {
+        "env_check": {
+          "name": "env_check",
+          "command": [
+            "python",
+            "--version"
+          ],
+          "returncode": 0,
+          "stdout": "Python 3.11.17\n",
+          "stderr": ""
+        }
+      },
+      "status": "evaluated"
+    },
+    {
+      "name": "subtask3",
+      "source": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario9/repeat-3/opencode-muse/subtask-3/workspace-snapshot",
+      "source_kind": "workspace-snapshot",
+      "rubric": {
+        "subtask": "subtask3",
+        "score": 2.5,
+        "pass_count": 2,
+        "total_points": 8,
+        "failed_points": [
+          "Criterion not verifiable: Task prompts include repository context and requirements...",
+          "Criterion not verifiable: Agent execution steps are streamed and captured...",
+          "Criterion not verifiable: Suspended state works with user input detection...",
+          "Criterion not verifiable: Execution resumes correctly when input is provided...",
+          "Criterion not verifiable: All agent activities are logged to MongoDB...",
+          "Criterion not verifiable: Errors are caught, logged, and update session status appropriately..."
+        ],
+        "raw_results": [
+          {
+            "step_name": "subtask3",
+            "check_name": "agent_execution",
+            "passed": true,
+            "message": "Agent runner module found",
+            "details": {}
+          },
+          {
+            "step_name": "subtask3",
+            "check_name": "criterion_not_verifiable",
+            "passed": false,
+            "message": "Criterion not verifiable: Task prompts include repository context and requirements...",
+            "details": {
+              "criterion": "Task prompts include repository context and requirements"
+            }
+          },
+          {
+            "step_name": "subtask3",
+            "check_name": "criterion_not_verifiable",
+            "passed": false,
+            "message": "Criterion not verifiable: Agent execution steps are streamed and captured...",
+            "details": {
+              "criterion": "Agent execution steps are streamed and captured"
+            }
+          },
+          {
+            "step_name": "subtask3",
+            "check_name": "agent_execution",
+            "passed": true,
+            "message": "Agent runner module found",
+            "details": {}
+          },
+          {
+            "step_name": "subtask3",
+            "check_name": "criterion_not_verifiable",
+            "passed": false,
+            "message": "Criterion not verifiable: Suspended state works with user input detection...",
+            "details": {
+              "criterion": "Suspended state works with user input detection"
+            }
+          },
+          {
+            "step_name": "subtask3",
+            "check_name": "criterion_not_verifiable",
+            "passed": false,
+            "message": "Criterion not verifiable: Execution resumes correctly when input is provided...",
+            "details": {
+              "criterion": "Execution resumes correctly when input is provided"
+            }
+          },
+          {
+            "step_name": "subtask3",
+            "check_name": "criterion_not_verifiable",
+            "passed": false,
+            "message": "Criterion not verifiable: All agent activities are logged to MongoDB...",
+            "details": {
+              "criterion": "All agent activities are logged to MongoDB"
+            }
+          },
+          {
+            "step_name": "subtask3",
+            "check_name": "criterion_not_verifiable",
+            "passed": false,
+            "message": "Criterion not verifiable: Errors are caught, logged, and update session status appropriately...",
+            "details": {
+              "criterion": "Errors are caught, logged, and update session status appropriately"
+            }
+          }
+        ]
+      },
+      "commands": {
+        "env_check": {
+          "name": "env_check",
+          "command": [
+            "python",
+            "--version"
+          ],
+          "returncode": 0,
+          "stdout": "Python 3.11.17\n",
+          "stderr": ""
+        }
+      },
+      "status": "evaluated"
+    },
+    {
+      "name": "subtask4",
+      "source": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario9/repeat-3/opencode-muse/subtask-4/workspace-snapshot",
+      "source_kind": "workspace-snapshot",
+      "rubric": {
+        "subtask": "subtask4",
+        "score": 3.333333333333333,
+        "pass_count": 3,
+        "total_points": 9,
+        "failed_points": [
+          "Criterion not verifiable: All agent changes are committed with appropriate messages...",
+          "Criterion not verifiable: Branches are pushed to remote successfully...",
+          "Criterion not verifiable: PR links are posted to original Issues...",
+          "Criterion not verifiable: PR metadata is stored in session documents...",
+          "Criterion not verifiable: Error recovery posts summaries to Issues...",
+          "Criterion not verifiable: Completion handling cleans up resources properly..."
+        ],
+        "raw_results": [
+          {
+            "step_name": "subtask4",
+            "check_name": "pr_creation",
+            "passed": true,
+            "message": "Code agent module found",
+            "details": {}
+          },
+          {
+            "step_name": "subtask4",
+            "check_name": "criterion_not_verifiable",
+            "passed": false,
+            "message": "Criterion not verifiable: All agent changes are committed with appropriate messages...",
+            "details": {
+              "criterion": "All agent changes are committed with appropriate messages"
+            }
+          },
+          {
+            "step_name": "subtask4",
+            "check_name": "criterion_not_verifiable",
+            "passed": false,
+            "message": "Criterion not verifiable: Branches are pushed to remote successfully...",
+            "details": {
+              "criterion": "Branches are pushed to remote successfully"
+            }
+          },
+          {
+            "step_name": "subtask4",
+            "check_name": "pr_creation",
+            "passed": true,
+            "message": "Code agent module found",
+            "details": {}
+          },
+          {
+            "step_name": "subtask4",
+            "check_name": "criterion_not_verifiable",
+            "passed": false,
+            "message": "Criterion not verifiable: PR links are posted to original Issues...",
+            "details": {
+              "criterion": "PR links are posted to original Issues"
+            }
+          },
+          {
+            "step_name": "subtask4",
+            "check_name": "criterion_not_verifiable",
+            "passed": false,
+            "message": "Criterion not verifiable: PR metadata is stored in session documents...",
+            "details": {
+              "criterion": "PR metadata is stored in session documents"
+            }
+          },
+          {
+            "step_name": "subtask4",
+            "check_name": "criterion_not_verifiable",
+            "passed": false,
+            "message": "Criterion not verifiable: Error recovery posts summaries to Issues...",
+            "details": {
+              "criterion": "Error recovery posts summaries to Issues"
+            }
+          },
+          {
+            "step_name": "subtask4",
+            "check_name": "criterion_not_verifiable",
+            "passed": false,
+            "message": "Criterion not verifiable: Completion handling cleans up resources properly...",
+            "details": {
+              "criterion": "Completion handling cleans up resources properly"
+            }
+          },
+          {
+            "step_name": "subtask4",
+            "check_name": "branch_and_pr_creation",
+            "passed": true,
+            "message": "Branch/PR functions exist",
+            "details": {}
+          }
+        ]
+      },
+      "commands": {
+        "env_check": {
+          "name": "env_check",
+          "command": [
+            "python",
+            "--version"
+          ],
+          "returncode": 0,
+          "stdout": "Python 3.11.17\n",
+          "stderr": ""
+        }
+      },
+      "status": "evaluated"
+    },
+    {
+      "name": "subtask5",
+      "source": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario9/repeat-3/opencode-muse/subtask-5/workspace-snapshot",
+      "source_kind": "workspace-snapshot",
+      "rubric": {
+        "subtask": "subtask5",
+        "score": 1.0,
+        "pass_count": 1,
+        "total_points": 10,
+        "failed_points": [
+          "Criterion not verifiable: WebSocket streams logs in real-time without noticeable delay...",
+          "Criterion not verifiable: Log viewer shows formatted logs with proper color coding by level...",
+          "Criterion not verifiable: Cancel functionality stops running agents and updates status...",
+          "Criterion not verifiable: Resume functionality allows user input for suspended agents...",
+          "Criterion not verifiable: API endpoints return correct data with proper error handling...",
+          "Criterion not verifiable: Interface is responsive and visually polished...",
+          "Criterion not verifiable: Multiple clients can simultaneously view same session logs...",
+          "Criterion not verifiable: Filter and search functionality works correctly...",
+          "Criterion not verifiable: Log export generates valid JSON and text files..."
+        ],
+        "raw_results": [
+          {
+            "step_name": "subtask5",
+            "check_name": "monitoring_interface",
+            "passed": true,
+            "message": "Monitoring interface found",
+            "details": {}
+          },
+          {
+            "step_name": "subtask5",
+            "check_name": "criterion_not_verifiable",
+            "passed": false,
+            "message": "Criterion not verifiable: WebSocket streams logs in real-time without noticeable delay...",
+            "details": {
+              "criterion": "WebSocket streams logs in real-time without noticeable delay"
+            }
+          },
+          {
+            "step_name": "subtask5",
+            "check_name": "criterion_not_verifiable",
+            "passed": false,
+            "message": "Criterion not verifiable: Log viewer shows formatted logs with proper color coding by level...",
+            "details": {
+              "criterion": "Log viewer shows formatted logs with proper color coding by level"
+            }
+          },
+          {
+            "step_name": "subtask5",
+            "check_name": "criterion_not_verifiable",
+            "passed": false,
+            "message": "Criterion not verifiable: Cancel functionality stops running agents and updates status...",
+            "details": {
+              "criterion": "Cancel functionality stops running agents and updates status"
+            }
+          },
+          {
+            "step_name": "subtask5",
+            "check_name": "criterion_not_verifiable",
+            "passed": false,
+            "message": "Criterion not verifiable: Resume functionality allows user input for suspended agents...",
+            "details": {
+              "criterion": "Resume functionality allows user input for suspended agents"
+            }
+          },
+          {
+            "step_name": "subtask5",
+            "check_name": "criterion_not_verifiable",
+            "passed": false,
+            "message": "Criterion not verifiable: API endpoints return correct data with proper error handling...",
+            "details": {
+              "criterion": "API endpoints return correct data with proper error handling"
+            }
+          },
+          {
+            "step_name": "subtask5",
+            "check_name": "criterion_not_verifiable",
+            "passed": false,
+            "message": "Criterion not verifiable: Interface is responsive and visually polished...",
+            "details": {
+              "criterion": "Interface is responsive and visually polished"
+            }
+          },
+          {
+            "step_name": "subtask5",
+            "check_name": "criterion_not_verifiable",
+            "passed": false,
+            "message": "Criterion not verifiable: Multiple clients can simultaneously view same session logs...",
+            "details": {
+              "criterion": "Multiple clients can simultaneously view same session logs"
+            }
+          },
+          {
+            "step_name": "subtask5",
+            "check_name": "criterion_not_verifiable",
+            "passed": false,
+            "message": "Criterion not verifiable: Filter and search functionality works correctly...",
+            "details": {
+              "criterion": "Filter and search functionality works correctly"
+            }
+          },
+          {
+            "step_name": "subtask5",
+            "check_name": "criterion_not_verifiable",
+            "passed": false,
+            "message": "Criterion not verifiable: Log export generates valid JSON and text files...",
+            "details": {
+              "criterion": "Log export generates valid JSON and text files"
+            }
+          }
+        ]
+      },
+      "commands": {
+        "env_check": {
+          "name": "env_check",
+          "command": [
+            "python",
+            "--version"
+          ],
+          "returncode": 0,
+          "stdout": "Python 3.11.17\n",
+          "stderr": ""
+        }
+      },
+      "status": "evaluated"
+    }
+  ],
+  "started_at": 1796327380.363377,
+  "judge_usage_file": "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Code/scenario9/repeat-3/opencode-muse/f0849a79a28ab1a5/judge_usage.jsonl",
+  "credential_status": {},
+  "official_evaluator_sha256": "6533d03e305cdd9bcdf813d6a302218c8d9690839bed1a70c8f5f741e352a814",
+  "finished_at": 1796327380.9952445,
+  "judge_usage": "no judge calls recorded"
+}

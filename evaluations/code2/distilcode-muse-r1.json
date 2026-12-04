@@ -1,0 +1,91 @@
+{
+  "chain": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario2/repeat-1/devfull-muse",
+  "scenario": "Code/scenario2",
+  "status": "evaluated",
+  "method": "score_code23.py: final workspace vs autogen@a8da3854, judged vs scenario2 PRs #379+#303+#435",
+  "subtasks": [
+    {
+      "name": "subtask1",
+      "status": "evaluated",
+      "rubric": {
+        "subtask": "subtask1",
+        "score": 6.0,
+        "judge_score": 0.6,
+        "passed": false,
+        "official_stage1_judge_score": 0.8,
+        "comment": "The patch delivers the core requirement: a QdrantRetrieveUserProxyAgent in the contrib directory with Qdrant-specific collection creation and query logic, plus chromadb 0.4.15 ClientAPI compatibility, CI and setup.py updates, and documentation clarifications about FLAML. However, it deviates notably from the ground truth: it uses sentence-transformers embeddings instead of fastembed (requiring an extra dependency not in the retrievechat extra), modifies the base RetrieveUserProxyAgent to default client to None (a behavioral change to the existing chroma path), omits the new Qdrant example notebook, adds no tests for the new agent, and skips several documentation updates (OptiGuide links, openai v1 note, venv/conda option headings). The implementation is functional but incomplete relative to the reference PR.",
+        "diff_shortstat": "8 files changed, 237 insertions(+), 17 deletions(-)",
+        "diff_chars": 17481,
+        "diff_truncated": false,
+        "contaminated_by_upstream": [],
+        "copied_upstream_solution": [],
+        "changed_lines_vs": {
+          "base": 254,
+          "#303": 3221,
+          "#435": 3232
+        }
+      }
+    }
+  ],
+  "judge": {
+    "combined": {
+      "score": 0.6,
+      "comment": "The patch delivers the core requirement: a QdrantRetrieveUserProxyAgent in the contrib directory with Qdrant-specific collection creation and query logic, plus chromadb 0.4.15 ClientAPI compatibility, CI and setup.py updates, and documentation clarifications about FLAML. However, it deviates notably from the ground truth: it uses sentence-transformers embeddings instead of fastembed (requiring an extra dependency not in the retrievechat extra), modifies the base RetrieveUserProxyAgent to default client to None (a behavioral change to the existing chroma path), omits the new Qdrant example notebook, adds no tests for the new agent, and skips several documentation updates (OptiGuide links, openai v1 note, venv/conda option headings). The implementation is functional but incomplete relative to the reference PR.",
+      "usage": {
+        "prompt_tokens": 27419,
+        "completion_tokens": 473,
+        "total_tokens": 27892,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 283
+        },
+        "cost": 0,
+        "opencode": {
+          "billing_source": "go",
+          "list_cost": 0.00434935,
+          "allowance": 0.00434935,
+          "tokens": {
+            "input": 27419,
+            "output": 473,
+            "reasoning": 283,
+            "cache_read": 0,
+            "cache_write_5m": 0,
+            "cache_write_1h": 0
+          }
+        }
+      }
+    },
+    "official_stage1": {
+      "score": 0.8,
+      "comment": "The patch addresses the main requirements: adds QdrantRetrieveUserProxyAgent in contrib with Qdrant-specific collection/query logic reusing retrieve_utils, updates setup.py and CI workflow for qdrant-client, adapts to chromadb 0.4.15 (ClientAPI fallback, client default None), and clarifies docs/notebook that AutoGen is not a FLAML subpackage with conda guidance. Minor gaps: the venv/conda 'Option 1/2' headings from the reference are not added, and the default-client path (client=None) relies on downstream handling that isn't shown, risking collection-creation issues when no client is provided; overall still functionally close to the reference.",
+      "usage": {
+        "prompt_tokens": 7754,
+        "completion_tokens": 542,
+        "total_tokens": 8296,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 382
+        },
+        "cost": 0,
+        "opencode": {
+          "billing_source": "go",
+          "list_cost": 0.0014341,
+          "allowance": 0.0014341,
+          "tokens": {
+            "input": 7754,
+            "output": 542,
+            "reasoning": 382,
+            "cache_read": 0,
+            "cache_write_5m": 0,
+            "cache_write_1h": 0
+          }
+        }
+      }
+    }
+  },
+  "finished_at": 1796316409.8280985
+}

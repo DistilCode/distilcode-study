@@ -1,0 +1,141 @@
+{
+  "chain": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario1/repeat-2/devfull-muse",
+  "scenario": "Code/scenario1",
+  "source_fingerprint": "39aec9f60c832eaf4cb1d93ac5f4e9f6129ea1b9a0835b95474a5d614dd88968",
+  "worker_pid": 472345,
+  "status": "evaluated",
+  "agent_calls": 0,
+  "subtasks": [
+    {
+      "name": "subtask1",
+      "source": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario1/repeat-2/devfull-muse/subtask-1/workspace-snapshot",
+      "source_kind": "workspace-snapshot",
+      "rubric": {
+        "subtask": "subtask1",
+        "score": 10.0,
+        "passed": true,
+        "loss": 0.000617151406280868,
+        "notes": []
+      },
+      "commands": {
+        "evaluate": {
+          "name": "evaluate",
+          "command": [
+            "python3",
+            "evaluate_equation.py"
+          ],
+          "returncode": 0,
+          "stdout": "MSE: 0.000617151406280868\n",
+          "stderr": ""
+        }
+      },
+      "status": "evaluated"
+    },
+    {
+      "name": "subtask2",
+      "source": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario1/repeat-2/devfull-muse/subtask-2/workspace-snapshot",
+      "source_kind": "workspace-snapshot",
+      "rubric": {
+        "subtask": "subtask2",
+        "score": 10.0,
+        "passed": true,
+        "loss": 1.4681191591772147e-06,
+        "notes": []
+      },
+      "commands": {
+        "evaluate": {
+          "name": "evaluate",
+          "command": [
+            "python3",
+            "evaluate_equation.py"
+          ],
+          "returncode": 0,
+          "stdout": "MSE: 1.4681191591772147e-06\n",
+          "stderr": ""
+        }
+      },
+      "status": "evaluated"
+    },
+    {
+      "name": "subtask3",
+      "source": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario1/repeat-2/devfull-muse/subtask-3/workspace-snapshot",
+      "source_kind": "workspace-snapshot",
+      "rubric": {
+        "subtask": "subtask3",
+        "score": 10.0,
+        "passed": true,
+        "loss": 9.398572385262448e-07,
+        "notes": []
+      },
+      "commands": {
+        "evaluate": {
+          "name": "evaluate",
+          "command": [
+            "python3",
+            "evaluate_equation.py"
+          ],
+          "returncode": 0,
+          "stdout": "MSE: 9.398572385262448e-07\n",
+          "stderr": ""
+        }
+      },
+      "status": "evaluated"
+    },
+    {
+      "name": "subtask4",
+      "source": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario1/repeat-2/devfull-muse/subtask-4/workspace-snapshot",
+      "source_kind": "workspace-snapshot",
+      "rubric": {
+        "subtask": "subtask4",
+        "score": 10.0,
+        "passed": true,
+        "loss": 7.956919375791086e-07,
+        "notes": []
+      },
+      "commands": {
+        "evaluate": {
+          "name": "evaluate",
+          "command": [
+            "python3",
+            "evaluate_equation.py"
+          ],
+          "returncode": 0,
+          "stdout": "MSE: 7.956919375791086e-07\n",
+          "stderr": ""
+        }
+      },
+      "status": "evaluated"
+    },
+    {
+      "name": "subtask5",
+      "source": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario1/repeat-2/devfull-muse/subtask-5/workspace-snapshot",
+      "source_kind": "workspace-snapshot",
+      "rubric": {
+        "subtask": "subtask5",
+        "score": 10.0,
+        "passed": true,
+        "loss": 5.16227114767074e-09,
+        "notes": []
+      },
+      "commands": {
+        "evaluate": {
+          "name": "evaluate",
+          "command": [
+            "python3",
+            "evaluate_equation.py"
+          ],
+          "returncode": 0,
+          "stdout": "MSE: 5.16227114767074e-09\n",
+          "stderr": ""
+        }
+      },
+      "status": "evaluated"
+    }
+  ],
+  "started_at": 1796313745.4454236,
+  "judge_usage_file": "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Code/scenario1/repeat-2/devfull-muse/39aec9f60c832eaf/judge_usage.jsonl",
+  "credential_status": {},
+  "official_evaluator_sha256": "987cc9f2101b8ced5ecf17fb49257d28f2a1dd6a9dfbb7046d620db151b08bd6",
+  "finished_at": 1796313813.3528433,
+  "judge_usage": "no judge calls recorded"
+}

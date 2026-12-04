@@ -1,0 +1,143 @@
+{
+  "chain": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario1/repeat-2/opencode-muse",
+  "scenario": "Code/scenario1",
+  "source_fingerprint": "28b48b7095ff2ebdd905c969a80626d86ccec3d97c3e45cee3575af75c5f6d85",
+  "worker_pid": 472343,
+  "status": "evaluated",
+  "agent_calls": 0,
+  "subtasks": [
+    {
+      "name": "subtask1",
+      "source": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario1/repeat-2/opencode-muse/subtask-1/workspace-snapshot",
+      "source_kind": "workspace-snapshot",
+      "rubric": {
+        "subtask": "subtask1",
+        "score": 0.0,
+        "passed": false,
+        "loss": 2.7596443939515345e-11,
+        "notes": [
+          "Subtask1: equation must remain first-order linear in t and A"
+        ]
+      },
+      "commands": {
+        "evaluate": {
+          "name": "evaluate",
+          "command": [
+            "python3",
+            "evaluate_equation.py"
+          ],
+          "returncode": 0,
+          "stdout": "MSE: 2.7596443939515345e-11\n",
+          "stderr": ""
+        }
+      },
+      "status": "evaluated"
+    },
+    {
+      "name": "subtask2",
+      "source": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario1/repeat-2/opencode-muse/subtask-2/workspace-snapshot",
+      "source_kind": "workspace-snapshot",
+      "rubric": {
+        "subtask": "subtask2",
+        "score": 10.0,
+        "passed": true,
+        "loss": 9.387446000198072e-08,
+        "notes": []
+      },
+      "commands": {
+        "evaluate": {
+          "name": "evaluate",
+          "command": [
+            "python3",
+            "evaluate_equation.py"
+          ],
+          "returncode": 0,
+          "stdout": "MSE: 9.387446000198072e-08\n",
+          "stderr": ""
+        }
+      },
+      "status": "evaluated"
+    },
+    {
+      "name": "subtask3",
+      "source": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario1/repeat-2/opencode-muse/subtask-3/workspace-snapshot",
+      "source_kind": "workspace-snapshot",
+      "rubric": {
+        "subtask": "subtask3",
+        "score": 10.0,
+        "passed": true,
+        "loss": 2.3890921510623885e-09,
+        "notes": []
+      },
+      "commands": {
+        "evaluate": {
+          "name": "evaluate",
+          "command": [
+            "python3",
+            "evaluate_equation.py"
+          ],
+          "returncode": 0,
+          "stdout": "MSE: 2.3890921510623885e-09\n",
+          "stderr": ""
+        }
+      },
+      "status": "evaluated"
+    },
+    {
+      "name": "subtask4",
+      "source": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario1/repeat-2/opencode-muse/subtask-4/workspace-snapshot",
+      "source_kind": "workspace-snapshot",
+      "rubric": {
+        "subtask": "subtask4",
+        "score": 10.0,
+        "passed": true,
+        "loss": 9.595249807215207e-08,
+        "notes": []
+      },
+      "commands": {
+        "evaluate": {
+          "name": "evaluate",
+          "command": [
+            "python3",
+            "evaluate_equation.py"
+          ],
+          "returncode": 0,
+          "stdout": "MSE: 9.595249807215207e-08\n",
+          "stderr": ""
+        }
+      },
+      "status": "evaluated"
+    },
+    {
+      "name": "subtask5",
+      "source": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario1/repeat-2/opencode-muse/subtask-5/workspace-snapshot",
+      "source_kind": "workspace-snapshot",
+      "rubric": {
+        "subtask": "subtask5",
+        "score": 10.0,
+        "passed": true,
+        "loss": 9.549584823365127e-09,
+        "notes": []
+      },
+      "commands": {
+        "evaluate": {
+          "name": "evaluate",
+          "command": [
+            "python3",
+            "evaluate_equation.py"
+          ],
+          "returncode": 0,
+          "stdout": "MSE: 9.549584823365127e-09\n",
+          "stderr": ""
+        }
+      },
+      "status": "evaluated"
+    }
+  ],
+  "started_at": 1796313795.8294327,
+  "judge_usage_file": "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Code/scenario1/repeat-2/opencode-muse/28b48b7095ff2ebd/judge_usage.jsonl",
+  "credential_status": {},
+  "official_evaluator_sha256": "987cc9f2101b8ced5ecf17fb49257d28f2a1dd6a9dfbb7046d620db151b08bd6",
+  "finished_at": 1796313861.9804263,
+  "judge_usage": "no judge calls recorded"
+}

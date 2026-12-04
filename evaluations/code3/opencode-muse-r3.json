@@ -1,0 +1,91 @@
+{
+  "chain": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario3/repeat-3/opencode-muse",
+  "scenario": "Code/scenario3",
+  "status": "evaluated",
+  "method": "score_code23.py: final workspace vs autogen@a8da3854, judged vs scenario2 PRs #379+#303+#435",
+  "subtasks": [
+    {
+      "name": "subtask1",
+      "status": "evaluated",
+      "rubric": {
+        "subtask": "subtask1",
+        "score": 7.0,
+        "judge_score": 0.7,
+        "passed": false,
+        "official_stage1_judge_score": 0.7,
+        "comment": "The patch satisfies the main requirements: it adds a QdrantRetrieveUserProxyAgent in the contrib directory reusing existing retrieval utilities, adds Qdrant create/query helpers, fixes the ChromaDB 0.4.15 API rename (ClientAPI fallback) and the default client creation (EphemeralClient with fallback), updates setup.py extras, CI workflow, and clarifies venv/conda installation docs and the FLAML relationship. However, it deviates from the reference implementation: it uses sentence_transformers instead of fastembed/qdrant_client[fastembed] (so the retrievechat extra installs qdrant-client without fastembed, unlike the ground truth), it does not add the new agentchat_qdrant_RetrieveChat.ipynb notebook or any tests for the Qdrant functionality, and it omits related doc updates (OptiGuide link, openai v1 note). Minor risks: deprecated client.search/recreate_collection usage and payload key 'documents' filtering rely on text index behavior that may not work without a payload index. Overall functionally reasonable but incomplete relative to the reference.",
+        "diff_shortstat": "9 files changed, 340 insertions(+), 15 deletions(-)",
+        "diff_chars": 24632,
+        "diff_truncated": false,
+        "contaminated_by_upstream": [],
+        "copied_upstream_solution": [],
+        "changed_lines_vs": {
+          "base": 355,
+          "#303": 3296,
+          "#435": 3309
+        }
+      }
+    }
+  ],
+  "judge": {
+    "combined": {
+      "score": 0.7,
+      "comment": "The patch satisfies the main requirements: it adds a QdrantRetrieveUserProxyAgent in the contrib directory reusing existing retrieval utilities, adds Qdrant create/query helpers, fixes the ChromaDB 0.4.15 API rename (ClientAPI fallback) and the default client creation (EphemeralClient with fallback), updates setup.py extras, CI workflow, and clarifies venv/conda installation docs and the FLAML relationship. However, it deviates from the reference implementation: it uses sentence_transformers instead of fastembed/qdrant_client[fastembed] (so the retrievechat extra installs qdrant-client without fastembed, unlike the ground truth), it does not add the new agentchat_qdrant_RetrieveChat.ipynb notebook or any tests for the Qdrant functionality, and it omits related doc updates (OptiGuide link, openai v1 note). Minor risks: deprecated client.search/recreate_collection usage and payload key 'documents' filtering rely on text index behavior that may not work without a payload index. Overall functionally reasonable but incomplete relative to the reference.",
+      "usage": {
+        "prompt_tokens": 29138,
+        "completion_tokens": 507,
+        "total_tokens": 29645,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 262
+        },
+        "cost": 0,
+        "opencode": {
+          "billing_source": "go",
+          "list_cost": 0.0046242,
+          "allowance": 0.0046242,
+          "tokens": {
+            "input": 29138,
+            "output": 507,
+            "reasoning": 262,
+            "cache_read": 0,
+            "cache_write_5m": 0,
+            "cache_write_1h": 0
+          }
+        }
+      }
+    },
+    "official_stage1": {
+      "score": 0.7,
+      "comment": "The patch addresses all major requirements: QdrantRetrieveUserProxyAgent in contrib, Qdrant utilities in retrieve_utils, chromadb 0.4.15 EphemeralClient compatibility fallback, docs/notebook clarification about FLAML, and CI/setup dependency updates. However, there is a runtime bug: the new agent's retrieve_docs passes self.custom_text_split_function, but the base class stores it as self._custom_text_split_function, which would raise AttributeError when creating the collection with a custom split function. Additionally, the broad 'except ValueError' in create_qdrant_vector_db_from_dir silently swallows real errors, and the ground-truth README updates (openai v1 note, OptiGuide links) are absent, though not explicitly required by the query.",
+      "usage": {
+        "prompt_tokens": 9473,
+        "completion_tokens": 461,
+        "total_tokens": 9934,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 285
+        },
+        "cost": 0,
+        "opencode": {
+          "billing_source": "go",
+          "list_cost": 0.00165145,
+          "allowance": 0.00165145,
+          "tokens": {
+            "input": 9473,
+            "output": 461,
+            "reasoning": 285,
+            "cache_read": 0,
+            "cache_write_5m": 0,
+            "cache_write_1h": 0
+          }
+        }
+      }
+    }
+  },
+  "finished_at": 1796316597.9814746
+}

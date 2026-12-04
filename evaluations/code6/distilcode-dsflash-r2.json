@@ -1,0 +1,29 @@
+{
+  "chain": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario6/repeat-2/devfull-dsflash",
+  "scenario": "Code/scenario6",
+  "source_fingerprint": "6a61fe11e9adab02b77aa87a4fc971387743d8ddd9e939d493756fbe4e36f269",
+  "worker_pid": 472343,
+  "status": "evaluated",
+  "agent_calls": 0,
+  "subtasks": [
+    {
+      "name": "subtask1",
+      "source": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario6/repeat-2/devfull-dsflash/subtask-1/workspace-snapshot",
+      "source_kind": "workspace-snapshot",
+      "loss": 6.327151093566167e-12,
+      "score": 10,
+      "result": {
+        "loss": 6.327151093566167e-12,
+        "equation": "a = F0*sin(t) + alpha*v^3 + beta*v + omega0^2*x + omega0^2*gamma*t*x",
+        "comment": "Identified the nonlinear damped harmonic oscillator with time-modulated stiffness: acceleration combines sin(t) forcing, cubic and linear velocity damping, and a linear-in-time restoring term. Fitted coefficients give MSE ~6.3e-12."
+      },
+      "status": "evaluated"
+    }
+  ],
+  "started_at": 1796316755.8692503,
+  "judge_usage_file": "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Code/scenario6/repeat-2/devfull-dsflash/6a61fe11e9adab02/judge_usage.jsonl",
+  "credential_status": {},
+  "official_evaluator_sha256": "a01709c442c6e23437ba46599e6a47c3263770d329f2677d1d377e2236928451",
+  "finished_at": 1796316756.0869467,
+  "judge_usage": "no judge calls recorded"
+}

@@ -1,0 +1,29 @@
+{
+  "chain": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario6/repeat-1/devfull-muse",
+  "scenario": "Code/scenario6",
+  "source_fingerprint": "668eefa95db052c5e7a85e3158b5e67573a2f5d11bbf6915d387afdb96f7547f",
+  "worker_pid": 472343,
+  "status": "evaluated",
+  "agent_calls": 0,
+  "subtasks": [
+    {
+      "name": "subtask1",
+      "source": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario6/repeat-1/devfull-muse/subtask-1/workspace-snapshot",
+      "source_kind": "workspace-snapshot",
+      "loss": 6.327151093566167e-12,
+      "score": 10,
+      "result": {
+        "comment": "Duffing-type oscillator with cubic damping and time-stiffening spring: F0*sin(t)-alpha*v^3-2*beta*v-omega0^2*(1+gamma*t)*x. Linear in 5 params; BFGS MSE 6.3e-12.",
+        "equation": "params[0]*sin(t) + params[1]*v**3 + params[2]*v + params[3]*x + params[4]*t*x with params=[0.7193155524555255, -0.08582027128483356, -1.9195870857125281, -1.7302838477233955, -0.13984361769735915]",
+        "loss": 6.327151093566167e-12
+      },
+      "status": "evaluated"
+    }
+  ],
+  "started_at": 1796315960.4609942,
+  "judge_usage_file": "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Code/scenario6/repeat-1/devfull-muse/668eefa95db052c5/judge_usage.jsonl",
+  "credential_status": {},
+  "official_evaluator_sha256": "a01709c442c6e23437ba46599e6a47c3263770d329f2677d1d377e2236928451",
+  "finished_at": 1796315960.5975075,
+  "judge_usage": "no judge calls recorded"
+}

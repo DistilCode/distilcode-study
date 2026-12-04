@@ -1,0 +1,29 @@
+{
+  "chain": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario7/repeat-1/devfull-muse",
+  "scenario": "Code/scenario7",
+  "source_fingerprint": "ddb889db2ef1218abe9142e624ccdb735e16e3e32f7bf28e022485fc3f3afc89",
+  "worker_pid": 472343,
+  "status": "evaluated",
+  "agent_calls": 0,
+  "subtasks": [
+    {
+      "name": "subtask1",
+      "source": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario7/repeat-1/devfull-muse/subtask-1/workspace-snapshot",
+      "source_kind": "workspace-snapshot",
+      "loss": 1.970877378714331e-11,
+      "score": 10,
+      "result": {
+        "comment": "Autonomous growth law: logistic plus linear and cube-root terms; near-1 scaled basis so BFGS converges to MSE 2e-11.",
+        "equation": "params[0]*2*a*P - params[1]*(a/K)*P**2 + params[2]*a*cbrt(P) with a=0.9909642091509507, K=39.01184604772507 (equals c0*P + c1*P^2 + c2*P^(1/3))",
+        "loss": 1.970877378714331e-11
+      },
+      "status": "evaluated"
+    }
+  ],
+  "started_at": 1796319072.9769719,
+  "judge_usage_file": "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Code/scenario7/repeat-1/devfull-muse/ddb889db2ef1218a/judge_usage.jsonl",
+  "credential_status": {},
+  "official_evaluator_sha256": "08304ad96e091418561d31852e84b06b151312bcc093165223f7e3a956ec655c",
+  "finished_at": 1796319073.07899,
+  "judge_usage": "no judge calls recorded"
+}

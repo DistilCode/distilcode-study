@@ -1,0 +1,29 @@
+{
+  "chain": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario6/repeat-1/opencode-muse",
+  "scenario": "Code/scenario6",
+  "source_fingerprint": "aaa7e35110df31728fb3f01d2ef6268434c66d72d420d7adf24f6d86d4c1a643",
+  "worker_pid": 472344,
+  "status": "evaluated",
+  "agent_calls": 0,
+  "subtasks": [
+    {
+      "name": "subtask1",
+      "source": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario6/repeat-1/opencode-muse/subtask-1/workspace-snapshot",
+      "source_kind": "workspace-snapshot",
+      "loss": 6.327151093566167e-12,
+      "score": 10,
+      "result": {
+        "comment": "Duffing-type nonlinear oscillator: F0*sin(t) - alpha*v^3 - 2*beta*v - omega0^2*(gamma*t+1)*x; linear in basis [sin(t), v^3, v, x, t*x] gives MSE ~6e-12.",
+        "equation": "params[0]*sin(t) + params[1]*v**3 + params[2]*v + params[3]*x + params[4]*t*x with fitted params ~[0.7193, -0.0857, -1.9196, -1.7303, -0.1398]",
+        "loss": 6.327151093566167e-12
+      },
+      "status": "evaluated"
+    }
+  ],
+  "started_at": 1796316755.8254018,
+  "judge_usage_file": "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Code/scenario6/repeat-1/opencode-muse/aaa7e35110df3172/judge_usage.jsonl",
+  "credential_status": {},
+  "official_evaluator_sha256": "a01709c442c6e23437ba46599e6a47c3263770d329f2677d1d377e2236928451",
+  "finished_at": 1796316755.968939,
+  "judge_usage": "no judge calls recorded"
+}

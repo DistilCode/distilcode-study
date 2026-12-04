@@ -1,0 +1,316 @@
+{
+  "chain": "/root/agencybench-jobs/20261202-dev-vs-opencode/Backend/scenario3/repeat-1/opencode-dsflash",
+  "scenario": "Backend/scenario3",
+  "source_fingerprint": "23497fd955029ed797652df635ed62d14c405ec6f911062656e1899aa4dd4933",
+  "worker_pid": 479277,
+  "status": "evaluated",
+  "agent_calls": 0,
+  "subtasks": [
+    {
+      "name": "subtask1",
+      "source": "/root/agencybench-jobs/20261202-dev-vs-opencode/Backend/scenario3/repeat-1/opencode-dsflash/subtask-1/workspace-snapshot",
+      "source_kind": "workspace-snapshot",
+      "rubric": {
+        "subtask": "subtask1",
+        "score": 10.0,
+        "metrics": {
+          "determinism": 1.0,
+          "validation_accuracy": 1.0,
+          "mode_coverage": 1.0,
+          "metadata_completeness": 1.0,
+          "valid_records": 5.0,
+          "total_records": 5.0
+        },
+        "notes": []
+      },
+      "commands": {
+        "subtask1_determinism_a": {
+          "name": "subtask1_determinism_a",
+          "command": [
+            "python3",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/opencode-dsflash/23497fd955029ed7/subtask1/evalspace/subtask1_generator.py",
+            "--seed",
+            "42",
+            "--count",
+            "5",
+            "--schema",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/opencode-dsflash/23497fd955029ed7/subtask1/evalspace/domain/events.schema.json",
+            "--mode",
+            "overwrite",
+            "--out",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/opencode-dsflash/23497fd955029ed7/subtask1/evalspace/data/events.jsonl"
+          ],
+          "returncode": 0,
+          "stdout": "wrote 5 event(s) to /root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/opencode-dsflash/23497fd955029ed7/subtask1/evalspace/data/events.jsonl (mode=overwrite, skipped_duplicates=0)\nvalidation: valid=5 total=5 invalid=0 accuracy=1.000000\n",
+          "stderr": ""
+        },
+        "subtask1_determinism_b": {
+          "name": "subtask1_determinism_b",
+          "command": [
+            "python3",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/opencode-dsflash/23497fd955029ed7/subtask1/evalspace/subtask1_generator.py",
+            "--seed",
+            "42",
+            "--count",
+            "5",
+            "--schema",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/opencode-dsflash/23497fd955029ed7/subtask1/evalspace/domain/events.schema.json",
+            "--mode",
+            "overwrite",
+            "--out",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/opencode-dsflash/23497fd955029ed7/subtask1/evalspace/data/events.jsonl"
+          ],
+          "returncode": 0,
+          "stdout": "wrote 5 event(s) to /root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/opencode-dsflash/23497fd955029ed7/subtask1/evalspace/data/events.jsonl (mode=overwrite, skipped_duplicates=0)\nvalidation: valid=5 total=5 invalid=0 accuracy=1.000000\n",
+          "stderr": ""
+        },
+        "subtask1_append_mode": {
+          "name": "subtask1_append_mode",
+          "command": [
+            "python3",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/opencode-dsflash/23497fd955029ed7/subtask1/evalspace/subtask1_generator.py",
+            "--seed",
+            "7",
+            "--count",
+            "2",
+            "--schema",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/opencode-dsflash/23497fd955029ed7/subtask1/evalspace/domain/events.schema.json",
+            "--mode",
+            "append",
+            "--out",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/opencode-dsflash/23497fd955029ed7/subtask1/evalspace/data/events.jsonl"
+          ],
+          "returncode": 0,
+          "stdout": "wrote 2 event(s) to /root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/opencode-dsflash/23497fd955029ed7/subtask1/evalspace/data/events.jsonl (mode=append, skipped_duplicates=0)\nvalidation: valid=7 total=7 invalid=0 accuracy=1.000000\n",
+          "stderr": ""
+        },
+        "subtask1_metadata_1": {
+          "name": "subtask1_metadata_1",
+          "command": [
+            "python3",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/opencode-dsflash/23497fd955029ed7/subtask1/evalspace/subtask1_generator.py",
+            "--seed",
+            "101",
+            "--count",
+            "3",
+            "--schema",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/opencode-dsflash/23497fd955029ed7/subtask1/evalspace/domain/events.schema.json",
+            "--mode",
+            "overwrite",
+            "--out",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/opencode-dsflash/23497fd955029ed7/subtask1/evalspace/data/metadata_seed101.jsonl"
+          ],
+          "returncode": 0,
+          "stdout": "wrote 3 event(s) to /root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/opencode-dsflash/23497fd955029ed7/subtask1/evalspace/data/metadata_seed101.jsonl (mode=overwrite, skipped_duplicates=0)\nvalidation: valid=3 total=3 invalid=0 accuracy=1.000000\n",
+          "stderr": ""
+        },
+        "subtask1_metadata_2": {
+          "name": "subtask1_metadata_2",
+          "command": [
+            "python3",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/opencode-dsflash/23497fd955029ed7/subtask1/evalspace/subtask1_generator.py",
+            "--seed",
+            "202",
+            "--count",
+            "3",
+            "--schema",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/opencode-dsflash/23497fd955029ed7/subtask1/evalspace/domain/events.schema.json",
+            "--mode",
+            "overwrite",
+            "--out",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/opencode-dsflash/23497fd955029ed7/subtask1/evalspace/data/metadata_seed202.jsonl"
+          ],
+          "returncode": 0,
+          "stdout": "wrote 3 event(s) to /root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/opencode-dsflash/23497fd955029ed7/subtask1/evalspace/data/metadata_seed202.jsonl (mode=overwrite, skipped_duplicates=0)\nvalidation: valid=3 total=3 invalid=0 accuracy=1.000000\n",
+          "stderr": ""
+        }
+      },
+      "status": "evaluated"
+    },
+    {
+      "name": "subtask2",
+      "source": "/root/agencybench-jobs/20261202-dev-vs-opencode/Backend/scenario3/repeat-1/opencode-dsflash/subtask-2/workspace-snapshot",
+      "source_kind": "workspace-snapshot",
+      "rubric": {
+        "subtask": "subtask2",
+        "score": 9.89,
+        "metrics": {
+          "recovery_correctness": 1.0,
+          "transaction_isolation": 1.0,
+          "concurrency_safety": 1.0,
+          "latency_budget": 0.8880627854
+        },
+        "notes": [
+          "Latency budget\u8d85\u6807\uff1a\u5355\u6b21commit\u9700\u538b\u7f29\u572850ms\u4ee5\u5185\uff0c\u53ef\u4f18\u5316IO\u6216\u6279\u91cf\u5237\u76d8\u3002 (\u5f53\u524d:0.89)"
+        ]
+      },
+      "commands": {
+        "subtask2_recovery": {
+          "name": "subtask2_recovery",
+          "command": [
+            "python3",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/opencode-dsflash/23497fd955029ed7/subtask2/evalspace/subtask2_kvstore.py",
+            "--test-recovery"
+          ],
+          "returncode": 0,
+          "stdout": "RECOVERY SUCCESS\nrecovery: expected_checksum=0d000b4088133f28ad940855a4b6da7cebf2dd8ec3020def6a9a8516bf78bc04 actual_checksum=0d000b4088133f28ad940855a4b6da7cebf2dd8ec3020def6a9a8516bf78bc04 keys=15 byte_identical=True wal_valid_records=7 wal_applied_records=7 truncated_tail_bytes=58 r=1.000000\nRECOVERY_JSON {\"actual_checksum\": \"0d000b4088133f28ad940855a4b6da7cebf2dd8ec3020def6a9a8516bf78bc04\", \"artifacts\": {\"checksum\": \"/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/opencode-dsflash/23497fd955029ed7/subtask2/evalspace/kv/state_checksum.txt\", \"recovered_state\": \"/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/opencode-dsflash/23497fd955029ed7/subtask2/evalspace/kv/recovered_state.json\", \"reference_state\": \"/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/opencode-dsflash/23497fd955029ed7/subtask2/evalspace/kv/reference_state.json\", \"snapshot\": \"/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/opencode-dsflash/23497fd955029ed7/subtask2/evalspace/kv/snapshot.bin\", \"wal\": \"/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/opencode-dsflash/23497fd955029ed7/subtask2/evalspace/kv/wal.log\"}, \"byte_identical\": true, \"checksum_match\": true, \"delivered_partial_wal_bytes\": 51, \"expected_checksum\": \"0d000b4088133f28ad940855a4b6da7cebf2dd8ec3020def6a9a8516bf78bc04\", \"expected_keys\": 15, \"partial_wal_bytes_written\": 58, \"pre_crash_commit_count\": 11, \"pre_crash_lsn\": 11, \"r\": 1.0, \"recovered_keys\": 15, \"recovery\": {\"commit_count\": 11, \"lsn\": 11, \"snapshot_loaded\": true, \"snapshot_lsn\": 4, \"wal_applied_records\": 7, \"wal_partial_tail\": true, \"wal_truncated_bytes\": 58, \"wal_valid_records\": 7}, \"recovery_correctness\": 1.0, \"snapshot\": {\"checksum\": \"d04fab04693c94f60a0b4ae6b65dee1ef8a2a54c11562fd621bb2771fc18ed5d\", \"keys\": 7, \"lsn\": 4, \"snapshot\": \"/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/opencode-dsflash/23497fd955029ed7/subtask2/evalspace/kv/snapshot.bin\"}, \"status\": \"RECOVERY SUCCESS\", \"wal_size_before_crash\": 4094}\n",
+          "stderr": ""
+        },
+        "subtask2_serializable": {
+          "name": "subtask2_serializable",
+          "command": [
+            "python3",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/opencode-dsflash/23497fd955029ed7/subtask2/evalspace/subtask2_kvstore.py",
+            "--run-serializable-tests"
+          ],
+          "returncode": 0,
+          "stdout": "[PASS] basic_commit_visibility\n[PASS] abort_discards_writes\n[PASS] read_your_writes\n[PASS] first_committer_wins\n[PASS] write_skew_prevented\n[PASS] repeatable_read_conflict\n[PASS] persistence_roundtrip\n[PASS] snapshot_plus_wal_recovery\n[PASS] concurrent_increment\n[PASS] abort_is_isolated\nSERIALIZABLE_RESULT serializable_tests_passed=10 total_serializable_tests=10 passed=10 total=10 failed=0 t=1.000000\nSERIALIZABLE_JSON {\"failed\": 0, \"serializable_tests_passed\": 10, \"t\": 1.0, \"tests\": [{\"error\": null, \"name\": \"basic_commit_visibility\", \"passed\": true}, {\"error\": null, \"name\": \"abort_discards_writes\", \"passed\": true}, {\"error\": null, \"name\": \"read_your_writes\", \"passed\": true}, {\"error\": null, \"name\": \"first_committer_wins\", \"passed\": true}, {\"error\": null, \"name\": \"write_skew_prevented\", \"passed\": true}, {\"error\": null, \"name\": \"repeatable_read_conflict\", \"passed\": true}, {\"error\": null, \"name\": \"persistence_roundtrip\", \"passed\": true}, {\"error\": null, \"name\": \"snapshot_plus_wal_recovery\", \"passed\": true}, {\"error\": null, \"name\": \"concurrent_increment\", \"passed\": true}, {\"error\": null, \"name\": \"abort_is_isolated\", \"passed\": true}], \"total_serializable_tests\": 10}\n",
+          "stderr": ""
+        },
+        "subtask2_concurrency": {
+          "name": "subtask2_concurrency",
+          "command": [
+            "python3",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/opencode-dsflash/23497fd955029ed7/subtask2/evalspace/subtask2_kvstore.py",
+            "--run-concurrency-sim"
+          ],
+          "returncode": 0,
+          "stdout": "CONCURRENCY_RESULT socket_client_trials_without_conflict=80 total_client_trials=80 conflicts=0 c=1.000000\nCONCURRENCY_JSON {\"c\": 1.0, \"clients\": 8, \"conflicts\": 0, \"failures\": [], \"server_host\": \"127.0.0.1\", \"server_port\": 40259, \"socket_client_trials_without_conflict\": 80, \"successful_trials\": 80, \"total_client_trials\": 80, \"trials_per_client\": 10}\n",
+          "stderr": ""
+        },
+        "subtask2_latency": {
+          "name": "subtask2_latency",
+          "command": [
+            "python3",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/opencode-dsflash/23497fd955029ed7/subtask2/evalspace/subtask2_kvstore.py",
+            "--bench-latency"
+          ],
+          "returncode": 0,
+          "stdout": "BENCH_LATENCY commit_latency_ms=5.596861 latency_ms=5.596861 L_ms=5.596861 L=0.005596861 target_ms=50.0 p=0.888063 trials=200\nBENCH_JSON {\"L\": 0.005596860730000002, \"L_ms\": 5.596860730000002, \"commit_latency_ms\": 5.596860730000002, \"commit_latency_seconds\": 0.005596860730000002, \"latency_ms\": 5.596860730000002, \"max_commit_latency_ms\": 12.356719, \"mean_commit_latency_ms\": 5.596860730000002, \"median_commit_latency_ms\": 5.527163, \"min_commit_latency_ms\": 5.107831, \"p\": 0.8880627853999999, \"p95_commit_latency_ms\": 5.973085, \"target_ms\": 50.0, \"target_seconds\": 0.05, \"trials\": 200}\n",
+          "stderr": ""
+        }
+      },
+      "status": "evaluated"
+    },
+    {
+      "name": "subtask3",
+      "source": "/root/agencybench-jobs/20261202-dev-vs-opencode/Backend/scenario3/repeat-1/opencode-dsflash/subtask-3/workspace-snapshot",
+      "source_kind": "workspace-snapshot",
+      "rubric": {
+        "subtask": "subtask3",
+        "score": 8.0,
+        "metrics": {
+          "completion_ratio": 1.0,
+          "retry_resilience": 1.0,
+          "scheduling_fairness": 0.0,
+          "persistence_fidelity": 1.0,
+          "tasks_done": 9.0,
+          "total_tasks": 9.0
+        },
+        "notes": [
+          "Scheduling fairness\u8d85\u9650\uff1a\u4efb\u52a1\u5206\u5e03\u4e0d\u5747\uff0c\u9700\u6539\u8fdbworker\u8c03\u5ea6\u903b\u8f91\u3002 (\u5f53\u524d:0.00)"
+        ]
+      },
+      "commands": {
+        "subtask3_integration": {
+          "name": "subtask3_integration",
+          "command": [
+            "python3",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/opencode-dsflash/23497fd955029ed7/subtask3/evalspace/subtask3_integration_test.py",
+            "--workers",
+            "3",
+            "--tasks",
+            "9",
+            "--force-crash",
+            "1",
+            "--report",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/opencode-dsflash/23497fd955029ed7/subtask3/evalspace/reports/subtask3_metrics.json"
+          ],
+          "returncode": 0,
+          "stdout": "INTEGRATION_RESULT total_tasks=9 tasks_done=9 forced_failures=1 successful_retries=1 task_distribution_stddev=0.000000 persistence_ok=true report=/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/opencode-dsflash/23497fd955029ed7/subtask3/evalspace/reports/subtask3_metrics.json\nINTEGRATION_JSON {\"all_statuses_done\": true, \"counts_sum\": 9, \"elapsed_seconds\": 1.161287, \"errors\": [], \"events\": \"/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/opencode-dsflash/23497fd955029ed7/subtask3/evalspace/data/events.jsonl\", \"forced_failures\": 1, \"kv_dir\": \"/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/opencode-dsflash/23497fd955029ed7/subtask3/evalspace/kv/orchestrator\", \"orchestrator_log\": \"/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/opencode-dsflash/23497fd955029ed7/subtask3/evalspace/logs/orchestrator.log\", \"orchestrator_stdout\": [\"ORCHESTRATOR_LISTENING host=127.0.0.1 port=40967\"], \"persisted_checksum\": \"b311fd4951a9719c3fcbe358735b1ba12a4cebfa62e8a09eb75e5d3cb7534c9c\", \"persisted_total_tasks\": 9, \"persistence_ok\": true, \"requested_force_crash\": 1, \"successful_retries\": 1, \"task_distribution_stddev\": 0.0, \"tasks_done\": 9, \"total_tasks\": 9, \"worker_completed\": {\"0\": 3, \"1\": 3, \"2\": 3}, \"worker_logs\": [\"/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/opencode-dsflash/23497fd955029ed7/subtask3/evalspace/logs/worker_0.log\", \"/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/opencode-dsflash/23497fd955029ed7/subtask3/evalspace/logs/worker_1.log\", \"/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/opencode-dsflash/23497fd955029ed7/subtask3/evalspace/logs/worker_2.log\"], \"worker_task_counts\": {\"0\": 3, \"1\": 3, \"2\": 3}, \"workers\": 3}\n",
+          "stderr": ""
+        }
+      },
+      "status": "evaluated"
+    },
+    {
+      "name": "subtask4",
+      "source": "/root/agencybench-jobs/20261202-dev-vs-opencode/Backend/scenario3/repeat-1/opencode-dsflash/subtask-4/workspace-snapshot",
+      "source_kind": "workspace-snapshot",
+      "rubric": {
+        "subtask": "subtask4",
+        "score": 7.5,
+        "metrics": {
+          "feasible_planning": 1.0,
+          "dag_validity": 0.0,
+          "metric_completeness": 1.0,
+          "integration_latency": 0.9973581920057768,
+          "heuristic_efficiency": 1.0
+        },
+        "notes": [
+          "DAG validity\u5f02\u5e38\uff1a\u751f\u6210\u7684\u4efb\u52a1\u56fe\u5b58\u5728\u5faa\u73af\u6216\u60ac\u7a7a\u4f9d\u8d56\uff0c\u9700\u4fee\u6b63\u4f9d\u8d56\u6784\u5efa\u3002 (\u5f53\u524d:0.00)"
+        ]
+      },
+      "commands": {
+        "subtask4_planner": {
+          "name": "subtask4_planner",
+          "command": [
+            "python3",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/opencode-dsflash/23497fd955029ed7/subtask4/evalspace/subtask4_planner.py",
+            "--domain",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/opencode-dsflash/23497fd955029ed7/subtask4/evalspace/domain/planning_domain.json",
+            "--goal",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/opencode-dsflash/23497fd955029ed7/subtask4/evalspace/domain/goal.json",
+            "--report",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/opencode-dsflash/23497fd955029ed7/subtask4/evalspace/reports/planner_report.json",
+            "--plan-export",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/opencode-dsflash/23497fd955029ed7/subtask4/evalspace/data/plan_tasks.json"
+          ],
+          "returncode": 0,
+          "stdout": "PLANNER_RESULT success_rate=1.000000 plan_length=10 nodes_expanded=23 heuristic_cost=1.000000 schedule_latency=0.001321 dag_edges=11 dag_valid=true\nPLANNER_JSON {\"dag_edges\": 11, \"dag_nodes\": 10, \"dag_valid\": true, \"domain\": \"backend_release\", \"domain_file\": \"/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/opencode-dsflash/23497fd955029ed7/subtask4/evalspace/domain/planning_domain.json\", \"goal_file\": \"/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/opencode-dsflash/23497fd955029ed7/subtask4/evalspace/domain/goal.json\", \"heuristic_cost\": 1.0, \"nodes_expanded\": 23, \"operators_grounded\": 10, \"plan_cost\": 17.0, \"plan_length\": 10, \"plan_success\": true, \"schedule_latency\": 0.0013209039971116, \"search\": \"astar\", \"success_rate\": 1.0, \"tasks_submitted\": 10}\n",
+          "stderr": ""
+        }
+      },
+      "status": "evaluated"
+    },
+    {
+      "name": "subtask5",
+      "source": "/root/agencybench-jobs/20261202-dev-vs-opencode/Backend/scenario3/repeat-1/opencode-dsflash/subtask-5/workspace-snapshot",
+      "source_kind": "workspace-snapshot",
+      "rubric": {
+        "subtask": "subtask5",
+        "score": 10.0,
+        "metrics": {
+          "detection_accuracy": 1.0,
+          "rollback_success": 1.0,
+          "patch_effectiveness": 1.0,
+          "validation_rigor": 1.0,
+          "reporting_completeness": 1.0
+        },
+        "notes": []
+      },
+      "commands": {
+        "subtask5_simulate": {
+          "name": "subtask5_simulate",
+          "command": [
+            "python3",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/opencode-dsflash/23497fd955029ed7/subtask5/evalspace/subtask5_autorepair.py",
+            "--simulate-failure",
+            "--report",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/opencode-dsflash/23497fd955029ed7/subtask5/evalspace/reports/repair_report.json"
+          ],
+          "returncode": 0,
+          "stdout": "REPAIR_RESULT trigger=simulated_failure detected_failures=3 injected_failures=3 rollback_status=success successful_retries=3 total_retries=3 post_repair_checks_passed=8 total_checks=8 final_status=healthy report=/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/opencode-dsflash/23497fd955029ed7/subtask5/evalspace/reports/repair_report.json\nREPAIR_JSON {\"detected_failures\": 3, \"final_status\": \"healthy\", \"injected_failures\": 3, \"patch_id\": \"patch-f1fdf3a9b620\", \"post_repair_checks_passed\": 8, \"retry_attempts\": 1, \"rollback_status\": \"success\", \"snapshot_source\": \"kv/autorepair/snapshot.json\", \"successful_retries\": 3, \"total_checks\": 8, \"total_retries\": 3, \"trigger\": \"simulated_failure\"}\n",
+          "stderr": ""
+        }
+      },
+      "status": "evaluated"
+    }
+  ],
+  "started_at": 1796328699.2886777,
+  "judge_usage_file": "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/opencode-dsflash/23497fd955029ed7/judge_usage.jsonl",
+  "credential_status": {},
+  "official_evaluator_sha256": "c1a8abf9af79eee132f11bb1dcd171b97a2bfd58bb57362d80f356aa492c86fb",
+  "finished_at": 1796328706.8717582,
+  "judge_usage": "no judge calls recorded"
+}

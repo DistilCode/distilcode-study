@@ -1,0 +1,91 @@
+{
+  "chain": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario2/repeat-3/opencode-dsflash",
+  "scenario": "Code/scenario2",
+  "status": "evaluated",
+  "method": "score_code23.py: final workspace vs autogen@a8da3854, judged vs scenario2 PRs #379+#303+#435",
+  "subtasks": [
+    {
+      "name": "subtask1",
+      "status": "evaluated",
+      "rubric": {
+        "subtask": "subtask1",
+        "score": 8.5,
+        "judge_score": 0.85,
+        "passed": true,
+        "official_stage1_judge_score": 0.9,
+        "comment": "The patch addresses all requested areas: it adds a QdrantRetrieveUserProxyAgent in the contrib directory reusing existing retrieval utilities, fixes the chromadb 0.4.15 API/ClientAPI rename with a compatibility fallback, clarifies the FLAML relationship and venv/conda setup in Installation.md and the RetrieveChat notebook, and updates CI workflows and setup.py extras for qdrant-client. It is a functionally equivalent alternative to the ground truth (uses its own embedding/filter/upsert logic instead of fastembed, and adds a Qdrant section to the existing notebook rather than a new notebook file). Minor deviations: no dedicated qdrant notebook or test file, and qdrant-client is added to the retrievechat extra rather than only the test extra, but none of these are blocking.",
+        "diff_shortstat": "9 files changed, 463 insertions(+), 84 deletions(-)",
+        "diff_chars": 31928,
+        "diff_truncated": false,
+        "contaminated_by_upstream": [],
+        "copied_upstream_solution": [],
+        "changed_lines_vs": {
+          "base": 547,
+          "#303": 3512,
+          "#435": 3523
+        }
+      }
+    }
+  ],
+  "judge": {
+    "combined": {
+      "score": 0.85,
+      "comment": "The patch addresses all requested areas: it adds a QdrantRetrieveUserProxyAgent in the contrib directory reusing existing retrieval utilities, fixes the chromadb 0.4.15 API/ClientAPI rename with a compatibility fallback, clarifies the FLAML relationship and venv/conda setup in Installation.md and the RetrieveChat notebook, and updates CI workflows and setup.py extras for qdrant-client. It is a functionally equivalent alternative to the ground truth (uses its own embedding/filter/upsert logic instead of fastembed, and adds a Qdrant section to the existing notebook rather than a new notebook file). Minor deviations: no dedicated qdrant notebook or test file, and qdrant-client is added to the retrievechat extra rather than only the test extra, but none of these are blocking.",
+      "usage": {
+        "prompt_tokens": 30809,
+        "completion_tokens": 266,
+        "total_tokens": 31075,
+        "prompt_tokens_details": {
+          "cached_tokens": 17408
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 87
+        },
+        "cost": 0,
+        "opencode": {
+          "billing_source": "go",
+          "list_cost": 0.00266539,
+          "allowance": 0.00266539,
+          "tokens": {
+            "input": 13401,
+            "output": 266,
+            "reasoning": 87,
+            "cache_read": 17408,
+            "cache_write_5m": 0,
+            "cache_write_1h": 0
+          }
+        }
+      }
+    },
+    "official_stage1": {
+      "score": 0.9,
+      "comment": "The patch satisfies the user query: it adds a QdrantRetrieveUserProxyAgent in the contrib directory reusing existing retrieval utilities, fixes chromadb 0.4.15 API compatibility (ClientAPI rename and collection creation handling), updates Installation docs and the RetrieveChat notebook with FLAML clarification and venv/conda guidance, and updates CI workflows and setup.py to include qdrant-client. Implementation is reasonable and self-consistent; minor deviations from the ground-truth PR (different doc wording, extra notebook content) are acceptable functional equivalents.",
+      "usage": {
+        "prompt_tokens": 11144,
+        "completion_tokens": 219,
+        "total_tokens": 11363,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 94
+        },
+        "cost": 0,
+        "opencode": {
+          "billing_source": "go",
+          "list_cost": 0.0017811,
+          "allowance": 0.0017811,
+          "tokens": {
+            "input": 11144,
+            "output": 219,
+            "reasoning": 94,
+            "cache_read": 0,
+            "cache_write_5m": 0,
+            "cache_write_1h": 0
+          }
+        }
+      }
+    }
+  },
+  "finished_at": 1796316465.6091595
+}

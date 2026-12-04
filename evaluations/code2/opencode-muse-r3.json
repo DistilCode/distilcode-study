@@ -1,0 +1,91 @@
+{
+  "chain": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario2/repeat-3/opencode-muse",
+  "scenario": "Code/scenario2",
+  "status": "evaluated",
+  "method": "score_code23.py: final workspace vs autogen@a8da3854, judged vs scenario2 PRs #379+#303+#435",
+  "subtasks": [
+    {
+      "name": "subtask1",
+      "status": "evaluated",
+      "rubric": {
+        "subtask": "subtask1",
+        "score": 4.0,
+        "judge_score": 0.4,
+        "passed": false,
+        "official_stage1_judge_score": 0.85,
+        "comment": "The patch adds a QdrantRetrieveUserProxyAgent, Qdrant create/query utilities, CI and setup.py updates, and doc clarifications, partially matching the requirements. However, it has critical issues: retrieve_docs references self._embedding_function, which does not exist on the base RetrieveUserProxyAgent at this version, causing an AttributeError at runtime; the Qdrant implementation uses sentence_transformers instead of the required fastembed-based integration; the teachable_agent change introduces a duplicated create_collection line; and the required new Qdrant example notebook and test file are missing. Documentation updates are only partially aligned with the ground truth.",
+        "diff_shortstat": "9 files changed, 319 insertions(+), 14 deletions(-)",
+        "diff_chars": 24183,
+        "diff_truncated": false,
+        "contaminated_by_upstream": [],
+        "copied_upstream_solution": [],
+        "changed_lines_vs": {
+          "base": 333,
+          "#303": 3272,
+          "#435": 3285
+        }
+      }
+    }
+  ],
+  "judge": {
+    "combined": {
+      "score": 0.4,
+      "comment": "The patch adds a QdrantRetrieveUserProxyAgent, Qdrant create/query utilities, CI and setup.py updates, and doc clarifications, partially matching the requirements. However, it has critical issues: retrieve_docs references self._embedding_function, which does not exist on the base RetrieveUserProxyAgent at this version, causing an AttributeError at runtime; the Qdrant implementation uses sentence_transformers instead of the required fastembed-based integration; the teachable_agent change introduces a duplicated create_collection line; and the required new Qdrant example notebook and test file are missing. Documentation updates are only partially aligned with the ground truth.",
+      "usage": {
+        "prompt_tokens": 29056,
+        "completion_tokens": 765,
+        "total_tokens": 29821,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 616
+        },
+        "cost": 0,
+        "opencode": {
+          "billing_source": "go",
+          "list_cost": 0.0047409,
+          "allowance": 0.0047409,
+          "tokens": {
+            "input": 29056,
+            "output": 765,
+            "reasoning": 616,
+            "cache_read": 0,
+            "cache_write_5m": 0,
+            "cache_write_1h": 0
+          }
+        }
+      }
+    },
+    "official_stage1": {
+      "score": 0.85,
+      "comment": "The patch addresses all major requirements: QdrantRetrieveUserProxyAgent in contrib with Qdrant-specific create/query logic in retrieve_utils, ChromaDB 0.4.15 compatibility (EphemeralClient/PersistentClient, BaseAPI fallback), documentation clarifications about FLAML and venv/conda setup, and CI/setup.py dependency updates for Qdrant. Minor flaws: a duplicated self.vec_db assignment in teachable_agent.py (harmless), and the Qdrant agent's client-override logic is slightly fragile (it replaces the chroma client set by the parent only when 'client' key is absent, and the ':memory:' fallback path could mask errors), but these do not break core functionality.",
+      "usage": {
+        "prompt_tokens": 9391,
+        "completion_tokens": 387,
+        "total_tokens": 9778,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 225
+        },
+        "cost": 0,
+        "opencode": {
+          "billing_source": "go",
+          "list_cost": 0.00160215,
+          "allowance": 0.00160215,
+          "tokens": {
+            "input": 9391,
+            "output": 387,
+            "reasoning": 225,
+            "cache_read": 0,
+            "cache_write_5m": 0,
+            "cache_write_1h": 0
+          }
+        }
+      }
+    }
+  },
+  "finished_at": 1796316492.320635
+}

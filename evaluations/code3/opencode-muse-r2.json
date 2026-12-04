@@ -1,0 +1,91 @@
+{
+  "chain": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario3/repeat-2/opencode-muse",
+  "scenario": "Code/scenario3",
+  "status": "evaluated",
+  "method": "score_code23.py: final workspace vs autogen@a8da3854, judged vs scenario2 PRs #379+#303+#435",
+  "subtasks": [
+    {
+      "name": "subtask1",
+      "status": "evaluated",
+      "rubric": {
+        "subtask": "subtask1",
+        "score": 5.0,
+        "judge_score": 0.5,
+        "passed": false,
+        "official_stage1_judge_score": 0.85,
+        "comment": "The patch adds a QdrantRetrieveUserProxyAgent in contrib, updates docs (venv/conda guidance, FLAML clarification), setup.py extras, and CI, satisfying the main Qdrant and documentation requirements. However, it omits the explicitly required ChromaDB 0.4.15 compatibility fix (the version-conditional API/ClientAPI import in retrieve_utils.py), only swapping chromadb.Client() for EphemeralClient(), and it does not add the Qdrant test file or the new Qdrant notebook, weakening test validation. Minor deviations: default agent name differs, fastembed-based embedding replaced with sentence-transformers, and retrieve_docs mutates _get_or_create. These omissions prevent full functional equivalence.",
+        "diff_shortstat": "7 files changed, 309 insertions(+), 7 deletions(-)",
+        "diff_chars": 20547,
+        "diff_truncated": false,
+        "contaminated_by_upstream": [],
+        "copied_upstream_solution": [],
+        "changed_lines_vs": {
+          "base": 316,
+          "#303": 3241,
+          "#435": 3260
+        }
+      }
+    }
+  ],
+  "judge": {
+    "combined": {
+      "score": 0.5,
+      "comment": "The patch adds a QdrantRetrieveUserProxyAgent in contrib, updates docs (venv/conda guidance, FLAML clarification), setup.py extras, and CI, satisfying the main Qdrant and documentation requirements. However, it omits the explicitly required ChromaDB 0.4.15 compatibility fix (the version-conditional API/ClientAPI import in retrieve_utils.py), only swapping chromadb.Client() for EphemeralClient(), and it does not add the Qdrant test file or the new Qdrant notebook, weakening test validation. Minor deviations: default agent name differs, fastembed-based embedding replaced with sentence-transformers, and retrieve_docs mutates _get_or_create. These omissions prevent full functional equivalence.",
+      "usage": {
+        "prompt_tokens": 28176,
+        "completion_tokens": 461,
+        "total_tokens": 28637,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 290
+        },
+        "cost": 0,
+        "opencode": {
+          "billing_source": "go",
+          "list_cost": 0.0044569,
+          "allowance": 0.0044569,
+          "tokens": {
+            "input": 28176,
+            "output": 461,
+            "reasoning": 290,
+            "cache_read": 0,
+            "cache_write_5m": 0,
+            "cache_write_1h": 0
+          }
+        }
+      }
+    },
+    "official_stage1": {
+      "score": 0.85,
+      "comment": "The patch addresses all query requirements: it clarifies FLAML relationship and venv/conda setup in docs and notebook, adds a QdrantRetrieveUserProxyAgent in the contrib directory reusing existing retrieval utilities, adapts the ChromaDB default client to chromadb.EphemeralClient (0.4.15 rename), and updates CI workflow and setup.py extras (retrievechat-qdrant/chromadb) plus example docs. Minor issues: the TypeError fallback in query_qdrant_vector_db retries with the same query_vector argument (would fail again on newer clients), and the ground-truth PR's additional README/docs edits (openai v1 note, OptiGuide links) are not replicated, but these are non-blocking relative to the stated requirements.",
+      "usage": {
+        "prompt_tokens": 8511,
+        "completion_tokens": 340,
+        "total_tokens": 8851,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 171
+        },
+        "cost": 0,
+        "opencode": {
+          "billing_source": "go",
+          "list_cost": 0.00144665,
+          "allowance": 0.00144665,
+          "tokens": {
+            "input": 8511,
+            "output": 340,
+            "reasoning": 171,
+            "cache_read": 0,
+            "cache_write_5m": 0,
+            "cache_write_1h": 0
+          }
+        }
+      }
+    }
+  },
+  "finished_at": 1796316548.8355618
+}

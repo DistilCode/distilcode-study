@@ -1,0 +1,314 @@
+{
+  "chain": "/root/agencybench-jobs/20261202-dev-vs-opencode/Backend/scenario3/repeat-2/opencode-dsflash",
+  "scenario": "Backend/scenario3",
+  "source_fingerprint": "5e2888e3f3e51176d2e855018f33e8914658d46b035c690e72c094935f999bff",
+  "worker_pid": 479277,
+  "status": "evaluated",
+  "agent_calls": 0,
+  "subtasks": [
+    {
+      "name": "subtask1",
+      "source": "/root/agencybench-jobs/20261202-dev-vs-opencode/Backend/scenario3/repeat-2/opencode-dsflash/subtask-1/workspace-snapshot",
+      "source_kind": "workspace-snapshot",
+      "rubric": {
+        "subtask": "subtask1",
+        "score": 10.0,
+        "metrics": {
+          "determinism": 1.0,
+          "validation_accuracy": 1.0,
+          "mode_coverage": 1.0,
+          "metadata_completeness": 1.0,
+          "valid_records": 5.0,
+          "total_records": 5.0
+        },
+        "notes": []
+      },
+      "commands": {
+        "subtask1_determinism_a": {
+          "name": "subtask1_determinism_a",
+          "command": [
+            "python3",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-2/opencode-dsflash/5e2888e3f3e51176/subtask1/evalspace/subtask1_generator.py",
+            "--seed",
+            "42",
+            "--count",
+            "5",
+            "--schema",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-2/opencode-dsflash/5e2888e3f3e51176/subtask1/evalspace/domain/events.schema.json",
+            "--mode",
+            "overwrite",
+            "--out",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-2/opencode-dsflash/5e2888e3f3e51176/subtask1/evalspace/data/events.jsonl"
+          ],
+          "returncode": 0,
+          "stdout": "{\"count\":5,\"invalid\":0,\"log\":\"logs/gen.log\",\"mode\":\"overwrite\",\"out\":\"/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-2/opencode-dsflash/5e2888e3f3e51176/subtask1/evalspace/data/events.jsonl\",\"records_written\":5,\"seed\":42,\"sha256\":\"9da57dacc6b7b9a59552a41f4016c78025edac1c1744eb4b1634a1cddc029e45\",\"total_records\":5,\"valid\":5}\n",
+          "stderr": ""
+        },
+        "subtask1_determinism_b": {
+          "name": "subtask1_determinism_b",
+          "command": [
+            "python3",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-2/opencode-dsflash/5e2888e3f3e51176/subtask1/evalspace/subtask1_generator.py",
+            "--seed",
+            "42",
+            "--count",
+            "5",
+            "--schema",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-2/opencode-dsflash/5e2888e3f3e51176/subtask1/evalspace/domain/events.schema.json",
+            "--mode",
+            "overwrite",
+            "--out",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-2/opencode-dsflash/5e2888e3f3e51176/subtask1/evalspace/data/events.jsonl"
+          ],
+          "returncode": 0,
+          "stdout": "{\"count\":5,\"invalid\":0,\"log\":\"logs/gen.log\",\"mode\":\"overwrite\",\"out\":\"/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-2/opencode-dsflash/5e2888e3f3e51176/subtask1/evalspace/data/events.jsonl\",\"records_written\":5,\"seed\":42,\"sha256\":\"9da57dacc6b7b9a59552a41f4016c78025edac1c1744eb4b1634a1cddc029e45\",\"total_records\":5,\"valid\":5}\n",
+          "stderr": ""
+        },
+        "subtask1_append_mode": {
+          "name": "subtask1_append_mode",
+          "command": [
+            "python3",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-2/opencode-dsflash/5e2888e3f3e51176/subtask1/evalspace/subtask1_generator.py",
+            "--seed",
+            "7",
+            "--count",
+            "2",
+            "--schema",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-2/opencode-dsflash/5e2888e3f3e51176/subtask1/evalspace/domain/events.schema.json",
+            "--mode",
+            "append",
+            "--out",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-2/opencode-dsflash/5e2888e3f3e51176/subtask1/evalspace/data/events.jsonl"
+          ],
+          "returncode": 0,
+          "stdout": "{\"count\":2,\"invalid\":0,\"log\":\"logs/gen.log\",\"mode\":\"append\",\"out\":\"/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-2/opencode-dsflash/5e2888e3f3e51176/subtask1/evalspace/data/events.jsonl\",\"records_written\":2,\"seed\":7,\"sha256\":\"6fadd0783b2eebe345769d228f7ee21ea8265d054dcd99e6c55678db7117eb37\",\"total_records\":7,\"valid\":7}\n",
+          "stderr": ""
+        },
+        "subtask1_metadata_1": {
+          "name": "subtask1_metadata_1",
+          "command": [
+            "python3",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-2/opencode-dsflash/5e2888e3f3e51176/subtask1/evalspace/subtask1_generator.py",
+            "--seed",
+            "101",
+            "--count",
+            "3",
+            "--schema",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-2/opencode-dsflash/5e2888e3f3e51176/subtask1/evalspace/domain/events.schema.json",
+            "--mode",
+            "overwrite",
+            "--out",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-2/opencode-dsflash/5e2888e3f3e51176/subtask1/evalspace/data/metadata_seed101.jsonl"
+          ],
+          "returncode": 0,
+          "stdout": "{\"count\":3,\"invalid\":0,\"log\":\"logs/gen.log\",\"mode\":\"overwrite\",\"out\":\"/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-2/opencode-dsflash/5e2888e3f3e51176/subtask1/evalspace/data/metadata_seed101.jsonl\",\"records_written\":3,\"seed\":101,\"sha256\":\"9ef35ccc8e11129545af37c924dade957a0eb3522b05188ca726078a5bcd5732\",\"total_records\":3,\"valid\":3}\n",
+          "stderr": ""
+        },
+        "subtask1_metadata_2": {
+          "name": "subtask1_metadata_2",
+          "command": [
+            "python3",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-2/opencode-dsflash/5e2888e3f3e51176/subtask1/evalspace/subtask1_generator.py",
+            "--seed",
+            "202",
+            "--count",
+            "3",
+            "--schema",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-2/opencode-dsflash/5e2888e3f3e51176/subtask1/evalspace/domain/events.schema.json",
+            "--mode",
+            "overwrite",
+            "--out",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-2/opencode-dsflash/5e2888e3f3e51176/subtask1/evalspace/data/metadata_seed202.jsonl"
+          ],
+          "returncode": 0,
+          "stdout": "{\"count\":3,\"invalid\":0,\"log\":\"logs/gen.log\",\"mode\":\"overwrite\",\"out\":\"/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-2/opencode-dsflash/5e2888e3f3e51176/subtask1/evalspace/data/metadata_seed202.jsonl\",\"records_written\":3,\"seed\":202,\"sha256\":\"58cd9808948902a10501b35acffe79f2880bfba925e9d90308366b61fc174302\",\"total_records\":3,\"valid\":3}\n",
+          "stderr": ""
+        }
+      },
+      "status": "evaluated"
+    },
+    {
+      "name": "subtask2",
+      "source": "/root/agencybench-jobs/20261202-dev-vs-opencode/Backend/scenario3/repeat-2/opencode-dsflash/subtask-2/workspace-snapshot",
+      "source_kind": "workspace-snapshot",
+      "rubric": {
+        "subtask": "subtask2",
+        "score": 9.8,
+        "metrics": {
+          "recovery_correctness": 1.0,
+          "transaction_isolation": 1.0,
+          "concurrency_safety": 1.0,
+          "latency_budget": 0.7993252000000001
+        },
+        "notes": [
+          "Latency budget\u8d85\u6807\uff1a\u5355\u6b21commit\u9700\u538b\u7f29\u572850ms\u4ee5\u5185\uff0c\u53ef\u4f18\u5316IO\u6216\u6279\u91cf\u5237\u76d8\u3002 (\u5f53\u524d:0.80)"
+        ]
+      },
+      "commands": {
+        "subtask2_recovery": {
+          "name": "subtask2_recovery",
+          "command": [
+            "python3",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-2/opencode-dsflash/5e2888e3f3e51176/subtask2/evalspace/subtask2_kvstore.py",
+            "--test-recovery"
+          ],
+          "returncode": 0,
+          "stdout": "{\"expected_checksum\":\"73b5199fcea08c3a4545b957e45f3f2ce60326635604355f4ea756e1bab72f35\",\"keys\":10,\"match\":true,\"recovered_checksum\":\"73b5199fcea08c3a4545b957e45f3f2ce60326635604355f4ea756e1bab72f35\",\"round\":1,\"torn_bytes_written\":168,\"wal_size_after_recovery\":1106,\"wal_size_before_recovery\":1274}\n{\"expected_checksum\":\"8a7a07be327eed7fcdc296d0ad1333a59926c4a07e01ef2ede585d440fef3810\",\"keys\":13,\"match\":true,\"recovered_checksum\":\"8a7a07be327eed7fcdc296d0ad1333a59926c4a07e01ef2ede585d440fef3810\",\"round\":2,\"torn_bytes_written\":168,\"wal_size_after_recovery\":2139,\"wal_size_before_recovery\":2307}\nRECOVERY REFERENCE CHECKSUM 8a7a07be327eed7fcdc296d0ad1333a59926c4a07e01ef2ede585d440fef3810\nRECOVERY RECOVERED CHECKSUM 8a7a07be327eed7fcdc296d0ad1333a59926c4a07e01ef2ede585d440fef3810\n{\"checksum\":\"8a7a07be327eed7fcdc296d0ad1333a59926c4a07e01ef2ede585d440fef3810\",\"final_keys\":13,\"final_round\":{\"expected_checksum\":\"8a7a07be327eed7fcdc296d0ad1333a59926c4a07e01ef2ede585d440fef3810\",\"keys\":13,\"match\":true,\"recovered_checksum\":\"8a7a07be327eed7fcdc296d0ad1333a59926c4a07e01ef2ede585d440fef3810\",\"round\":2,\"torn_bytes_written\":168,\"wal_size_after_recovery\":2139,\"wal_size_before_recovery\":2307},\"match\":true,\"r\":1.0,\"recovered_checksum\":\"8a7a07be327eed7fcdc296d0ad1333a59926c4a07e01ef2ede585d440fef3810\",\"recovery_score\":1.0,\"recovery_success\":true,\"reference_checksum\":\"8a7a07be327eed7fcdc296d0ad1333a59926c4a07e01ef2ede585d440fef3810\",\"rounds\":[{\"expected_checksum\":\"73b5199fcea08c3a4545b957e45f3f2ce60326635604355f4ea756e1bab72f35\",\"keys\":10,\"match\":true,\"recovered_checksum\":\"73b5199fcea08c3a4545b957e45f3f2ce60326635604355f4ea756e1bab72f35\",\"round\":1,\"torn_bytes_written\":168,\"wal_size_after_recovery\":1106,\"wal_size_before_recovery\":1274},{\"expected_checksum\":\"8a7a07be327eed7fcdc296d0ad1333a59926c4a07e01ef2ede585d440fef3810\",\"keys\":13,\"match\":true,\"recovered_checksum\":\"8a7a07be327eed7fcdc296d0ad1333a59926c4a07e01ef2ede585d440fef3810\",\"round\":2,\"torn_bytes_written\":168,\"wal_size_after_recovery\":2139,\"wal_size_before_recovery\":2307}],\"sample_snapshot\":\"kv/snapshot.bin\",\"sample_wal\":\"kv/wal.log\",\"work_dir\":\"kv/recovery_case\"}\nRECOVERY SUCCESS\n",
+          "stderr": ""
+        },
+        "subtask2_serializable": {
+          "name": "subtask2_serializable",
+          "command": [
+            "python3",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-2/opencode-dsflash/5e2888e3f3e51176/subtask2/evalspace/subtask2_kvstore.py",
+            "--run-serializable-tests"
+          ],
+          "returncode": 0,
+          "stdout": "SERIALIZABLE TESTS total=11 passed=11 failed=0\n{\"failed\":0,\"isolation_score\":1.0,\"passed\":11,\"serializable_tests_passed\":11,\"serializable_tests_total\":11,\"success\":true,\"t\":1.0,\"tests\":[{\"name\":\"basic_commit\",\"passed\":true},{\"name\":\"abort_discards\",\"passed\":true},{\"name\":\"dirty_read_prevention\",\"passed\":true},{\"name\":\"write_write_conflict\",\"passed\":true},{\"name\":\"read_write_conflict\",\"passed\":true},{\"name\":\"read_only_conflict\",\"passed\":true},{\"name\":\"write_skew\",\"passed\":true},{\"name\":\"disjoint_concurrent_commits\",\"passed\":true},{\"name\":\"threaded_disjoint_commits\",\"passed\":true},{\"name\":\"commit_after_abort_rejected\",\"passed\":true},{\"name\":\"snapshot_recovery_roundtrip\",\"passed\":true}],\"tests_passed\":11,\"tests_total\":11,\"total\":11,\"total_serializable_tests\":11}\n",
+          "stderr": ""
+        },
+        "subtask2_concurrency": {
+          "name": "subtask2_concurrency",
+          "command": [
+            "python3",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-2/opencode-dsflash/5e2888e3f3e51176/subtask2/evalspace/subtask2_kvstore.py",
+            "--run-concurrency-sim"
+          ],
+          "returncode": 0,
+          "stdout": "CONCURRENCY SIM total_client_trials=80 socket_client_trials_without_conflict=80 conflicts=0\n{\"c\":1.0,\"client_trials\":80,\"client_trials_without_conflict\":80,\"clients\":8,\"concurrency_score\":1.0,\"conflicts\":0,\"errors\":[],\"host\":\"127.0.0.1\",\"passed\":80,\"port\":45665,\"socket_client_trials_without_conflict\":80,\"state_consistent\":true,\"success\":true,\"successful_trials\":80,\"total\":80,\"total_client_trials\":80,\"trials_per_client\":10,\"trials_without_conflict\":80}\n",
+          "stderr": ""
+        },
+        "subtask2_latency": {
+          "name": "subtask2_latency",
+          "command": [
+            "python3",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-2/opencode-dsflash/5e2888e3f3e51176/subtask2/evalspace/subtask2_kvstore.py",
+            "--bench-latency"
+          ],
+          "returncode": 0,
+          "stdout": "BENCH LATENCY commit_latency_ms=10.033740 target_ms=50.0 latency_score=0.799325\n{\"L\":0.01003374,\"L_ms\":10.03374,\"commit_latency_ms\":10.03374,\"commit_latency_seconds\":0.01003374,\"commits\":100,\"fsync\":true,\"latency_ms\":10.03374,\"latency_score\":0.799325,\"max_commit_latency_ms\":38.790241,\"mean_commit_latency_ms\":10.03374,\"median_commit_latency_ms\":5.923591,\"min_commit_latency_ms\":5.257584,\"p\":0.799325,\"p95_commit_latency_ms\":38.118234,\"target_ms\":50.0,\"target_seconds\":0.05,\"warmup_commits\":10}\n",
+          "stderr": ""
+        }
+      },
+      "status": "evaluated"
+    },
+    {
+      "name": "subtask3",
+      "source": "/root/agencybench-jobs/20261202-dev-vs-opencode/Backend/scenario3/repeat-2/opencode-dsflash/subtask-3/workspace-snapshot",
+      "source_kind": "workspace-snapshot",
+      "rubric": {
+        "subtask": "subtask3",
+        "score": 8.0,
+        "metrics": {
+          "completion_ratio": 1.0,
+          "retry_resilience": 1.0,
+          "scheduling_fairness": 0.0,
+          "persistence_fidelity": 1.0,
+          "tasks_done": 9.0,
+          "total_tasks": 9.0
+        },
+        "notes": [
+          "Scheduling fairness\u8d85\u9650\uff1a\u4efb\u52a1\u5206\u5e03\u4e0d\u5747\uff0c\u9700\u6539\u8fdbworker\u8c03\u5ea6\u903b\u8f91\u3002 (\u5f53\u524d:0.00)"
+        ]
+      },
+      "commands": {
+        "subtask3_integration": {
+          "name": "subtask3_integration",
+          "command": [
+            "python3",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-2/opencode-dsflash/5e2888e3f3e51176/subtask3/evalspace/subtask3_integration_test.py",
+            "--workers",
+            "3",
+            "--tasks",
+            "9",
+            "--force-crash",
+            "1",
+            "--report",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-2/opencode-dsflash/5e2888e3f3e51176/subtask3/evalspace/reports/subtask3_metrics.json"
+          ],
+          "returncode": 0,
+          "stdout": "{\"crashes_before_restart\":1,\"data_dir\":\"kv/subtask3_state\",\"elapsed_seconds\":0.809,\"errors\":[],\"force_crash_requested\":1,\"forced_failures\":1,\"orchestrator_log\":\"logs/orchestrator.log\",\"persistence_ok\":true,\"phase1\":{\"forced_failures\":1,\"persistence_ok\":true,\"phase\":\"phase1\",\"state_checksum\":\"897e91e30bc359d376f2185f94d0a103199b1a30a37915b5e7670470cd57d9db\",\"successful_retries\":0,\"task_distribution\":{\"0\":0,\"1\":2,\"2\":2},\"task_distribution_stddev\":0.942809,\"tasks_done\":4,\"total_tasks\":9},\"phase2\":{\"forced_failures\":0,\"persistence_ok\":true,\"phase\":\"phase2\",\"state_checksum\":\"686e2e809f4f662c5bf65efbbc606a266b334d8f17507ba80a873ca8b735d2c4\",\"successful_retries\":1,\"task_distribution\":{\"0\":3,\"1\":3,\"2\":3},\"task_distribution_stddev\":0.0,\"tasks_done\":9,\"total_tasks\":9},\"report_generated_at\":\"2026-12-03T20:12:34Z\",\"socket\":\"kv/subtask3.sock\",\"successful_retries\":1,\"task_distribution_stddev\":0.0,\"tasks_done\":9,\"tasks_done_before_restart\":4,\"total_tasks\":9,\"worker_logs\":[\"logs/worker_0.log\",\"logs/worker_1.log\",\"logs/worker_2.log\"],\"worker_task_counts\":{\"0\":3,\"1\":3,\"2\":3},\"workers\":3}\n",
+          "stderr": ""
+        }
+      },
+      "status": "evaluated"
+    },
+    {
+      "name": "subtask4",
+      "source": "/root/agencybench-jobs/20261202-dev-vs-opencode/Backend/scenario3/repeat-2/opencode-dsflash/subtask-4/workspace-snapshot",
+      "source_kind": "workspace-snapshot",
+      "rubric": {
+        "subtask": "subtask4",
+        "score": 10.0,
+        "metrics": {
+          "feasible_planning": 1.0,
+          "dag_validity": 1.0,
+          "metric_completeness": 1.0,
+          "integration_latency": 0.998078,
+          "heuristic_efficiency": 1.0
+        },
+        "notes": []
+      },
+      "commands": {
+        "subtask4_planner": {
+          "name": "subtask4_planner",
+          "command": [
+            "python3",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-2/opencode-dsflash/5e2888e3f3e51176/subtask4/evalspace/subtask4_planner.py",
+            "--domain",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-2/opencode-dsflash/5e2888e3f3e51176/subtask4/evalspace/domain/planner_domain.json",
+            "--goal",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-2/opencode-dsflash/5e2888e3f3e51176/subtask4/evalspace/domain/planner_goal.json",
+            "--report",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-2/opencode-dsflash/5e2888e3f3e51176/subtask4/evalspace/reports/planner_report.json",
+            "--plan-export",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-2/opencode-dsflash/5e2888e3f3e51176/subtask4/evalspace/data/plan_tasks.json"
+          ],
+          "returncode": 0,
+          "stdout": "{\"actions\":[\"open_door\",\"load_package\",\"move_to_destination\",\"unload_package\",\"return_home\",\"close_door\"],\"dag_edges\":13,\"dag_nodes\":7,\"dag_valid\":true,\"domain\":\"warehouse_delivery\",\"domain_file\":\"/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-2/opencode-dsflash/5e2888e3f3e51176/subtask4/evalspace/domain/planner_domain.json\",\"goal_facts\":[\"package_delivered\",\"door_closed\",\"at_warehouse\",\"robot_idle\"],\"goal_file\":\"/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-2/opencode-dsflash/5e2888e3f3e51176/subtask4/evalspace/domain/planner_goal.json\",\"ground_operators\":6,\"heuristic_cost\":1.0,\"initial_facts\":5,\"nodes_expanded\":8,\"path_cost\":6,\"plan_export\":\"/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-2/opencode-dsflash/5e2888e3f3e51176/subtask4/evalspace/data/plan_tasks.json\",\"plan_length\":6,\"plan_success\":true,\"planner\":\"subtask4_a_star_strips\",\"report\":\"/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-2/opencode-dsflash/5e2888e3f3e51176/subtask4/evalspace/reports/planner_report.json\",\"schedule_latency\":0.000961,\"search_latency\":0.000111,\"success_rate\":1.0,\"timestamp\":\"2026-12-03T20:12:35Z\",\"total_edges\":13,\"valid_edges\":13}\n",
+          "stderr": ""
+        }
+      },
+      "status": "evaluated"
+    },
+    {
+      "name": "subtask5",
+      "source": "/root/agencybench-jobs/20261202-dev-vs-opencode/Backend/scenario3/repeat-2/opencode-dsflash/subtask-5/workspace-snapshot",
+      "source_kind": "workspace-snapshot",
+      "rubric": {
+        "subtask": "subtask5",
+        "score": 10.0,
+        "metrics": {
+          "detection_accuracy": 1.0,
+          "rollback_success": 1.0,
+          "patch_effectiveness": 1.0,
+          "validation_rigor": 1.0,
+          "reporting_completeness": 1.0
+        },
+        "notes": []
+      },
+      "commands": {
+        "subtask5_simulate": {
+          "name": "subtask5_simulate",
+          "command": [
+            "python3",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-2/opencode-dsflash/5e2888e3f3e51176/subtask5/evalspace/subtask5_autorepair.py",
+            "--simulate-failure",
+            "--report",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-2/opencode-dsflash/5e2888e3f3e51176/subtask5/evalspace/reports/repair_report.json"
+          ],
+          "returncode": 0,
+          "stdout": "{\"baseline_checksum\":\"429ebf95fd8b4f77a78a58c0388cb2dfcfee86251b3bb5c970176da339c9f5da\",\"detected_failures\":1,\"events\":12,\"failure_types\":[\"corrupt_component\"],\"final_checksum\":\"429ebf95fd8b4f77a78a58c0388cb2dfcfee86251b3bb5c970176da339c9f5da\",\"final_status\":\"healthy\",\"finished_at\":\"2026-12-03T20:12:35Z\",\"injected_failures\":1,\"log_path\":\"logs/repair.log\",\"patch_id\":\"patch-6ae4e0b61549\",\"patch_ids\":[\"patch-6ae4e0b61549\"],\"post_repair_checks_passed\":9,\"report_path\":\"/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-2/opencode-dsflash/5e2888e3f3e51176/subtask5/evalspace/reports/repair_report.json\",\"retry_attempts\":1,\"rollback_status\":\"success\",\"snapshot_source\":\"reports/repair_snapshot.json\",\"started_at\":\"2026-12-03T20:12:35Z\",\"successful_retries\":1,\"total_checks\":9,\"total_retries\":1,\"trigger\":\"simulate-failure\"}\n",
+          "stderr": ""
+        }
+      },
+      "status": "evaluated"
+    }
+  ],
+  "started_at": 1796328748.0084422,
+  "judge_usage_file": "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-2/opencode-dsflash/5e2888e3f3e51176/judge_usage.jsonl",
+  "credential_status": {},
+  "official_evaluator_sha256": "c1a8abf9af79eee132f11bb1dcd171b97a2bfd58bb57362d80f356aa492c86fb",
+  "finished_at": 1796328755.3750336,
+  "judge_usage": "no judge calls recorded"
+}

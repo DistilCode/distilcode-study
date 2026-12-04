@@ -1,0 +1,29 @@
+{
+  "chain": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario7/repeat-3/opencode-dsflash",
+  "scenario": "Code/scenario7",
+  "source_fingerprint": "c89a9c919e6422f45cb235b550e32e0c1d7c69b62640ef4bca06a567dd55c18a",
+  "worker_pid": 472343,
+  "status": "evaluated",
+  "agent_calls": 0,
+  "subtasks": [
+    {
+      "name": "subtask1",
+      "source": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario7/repeat-3/opencode-dsflash/subtask-1/workspace-snapshot",
+      "source_kind": "workspace-snapshot",
+      "loss": 1.9748557296240384e-11,
+      "score": 10,
+      "result": {
+        "loss": 1.9748557296240384e-11,
+        "equation": "dP_dt = 1.981927957*P - 0.0254016205*P**2 + 0.9909709566*P**(1/3) + -8.874e-06",
+        "comment": "Population growth is autonomous (no t dependence) and follows an extended logistic form: a linear Malthusian term r*P, a negative quadratic carrying-capacity term -(r/K)*P^2, and a sub-linear r*P^(1/3) term. Equivalent physical form: r*(1 - P/K)*P + r*P + r*P^(1/3) with r ~ 0.9910 and K ~ 39.0121. P is normalized by a fixed scale of 80 so the basis is well conditioned for BFGS; loss reaches the data noise floor."
+      },
+      "status": "evaluated"
+    }
+  ],
+  "started_at": 1796321411.3827398,
+  "judge_usage_file": "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Code/scenario7/repeat-3/opencode-dsflash/c89a9c919e6422f4/judge_usage.jsonl",
+  "credential_status": {},
+  "official_evaluator_sha256": "08304ad96e091418561d31852e84b06b151312bcc093165223f7e3a956ec655c",
+  "finished_at": 1796321411.5713384,
+  "judge_usage": "no judge calls recorded"
+}

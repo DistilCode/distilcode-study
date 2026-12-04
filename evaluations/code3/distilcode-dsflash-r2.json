@@ -1,0 +1,91 @@
+{
+  "chain": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario3/repeat-2/devfull-dsflash",
+  "scenario": "Code/scenario3",
+  "status": "evaluated",
+  "method": "score_code23.py: final workspace vs autogen@a8da3854, judged vs scenario2 PRs #379+#303+#435",
+  "subtasks": [
+    {
+      "name": "subtask1",
+      "status": "evaluated",
+      "rubric": {
+        "subtask": "subtask1",
+        "score": 5.5,
+        "judge_score": 0.55,
+        "passed": false,
+        "official_stage1_judge_score": 0.85,
+        "comment": "The AI patch delivers the core Qdrant integration (new QdrantRetrieveUserProxyAgent in contrib with create/query logic), setup.py/CI dependency updates, and documentation clarifications (venv/conda headings, not-a-FLAML-subpackage note, RetrieveChat notebook requirements). However, it fails the explicit ChromaDB 0.4.15 compatibility requirement: it does not adapt to the API->ClientAPI class rename, instead altering get_or_create collection logic, which does not address the requested fix. It also omits the new Qdrant example notebook, the test suite for the Qdrant agent, and several README/docs updates from the reference PR (OptiGuide link, openai v1 note, drop-in replacement wording). Functional core is present but key requirements and artifacts are missing.",
+        "diff_shortstat": "7 files changed, 221 insertions(+), 85 deletions(-)",
+        "diff_chars": 18268,
+        "diff_truncated": false,
+        "contaminated_by_upstream": [],
+        "copied_upstream_solution": [],
+        "changed_lines_vs": {
+          "base": 306,
+          "#303": 3287,
+          "#435": 3306
+        }
+      }
+    }
+  ],
+  "judge": {
+    "combined": {
+      "score": 0.55,
+      "comment": "The AI patch delivers the core Qdrant integration (new QdrantRetrieveUserProxyAgent in contrib with create/query logic), setup.py/CI dependency updates, and documentation clarifications (venv/conda headings, not-a-FLAML-subpackage note, RetrieveChat notebook requirements). However, it fails the explicit ChromaDB 0.4.15 compatibility requirement: it does not adapt to the API->ClientAPI class rename, instead altering get_or_create collection logic, which does not address the requested fix. It also omits the new Qdrant example notebook, the test suite for the Qdrant agent, and several README/docs updates from the reference PR (OptiGuide link, openai v1 note, drop-in replacement wording). Functional core is present but key requirements and artifacts are missing.",
+      "usage": {
+        "prompt_tokens": 27622,
+        "completion_tokens": 611,
+        "total_tokens": 28233,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 424
+        },
+        "cost": 0,
+        "opencode": {
+          "billing_source": "go",
+          "list_cost": 0.0044488,
+          "allowance": 0.0044488,
+          "tokens": {
+            "input": 27622,
+            "output": 611,
+            "reasoning": 424,
+            "cache_read": 0,
+            "cache_write_5m": 0,
+            "cache_write_1h": 0
+          }
+        }
+      }
+    },
+    "official_stage1": {
+      "score": 0.85,
+      "comment": "The patch addresses all query requirements: it adds a QdrantRetrieveUserProxyAgent in the contrib directory reusing existing retrieval utilities, fixes the ChromaDB 0.4.15 compatibility by replacing the removed get_or_create kwarg with get_or_create_collection/create_collection, clarifies venv/conda setup and the non-subpackage relationship with FLAML in Installation.md and the notebook, and updates CI workflow and setup.py to include qdrant-client. The Qdrant implementation handles multiple qdrant-client API versions (query_points/search_batch/search) and collection existence checks, which is robust. Minor deviations: the ground-truth PR is largely documentation-focused while the AI patch is implementation-focused, and the _collection=True hack in retrieve_docs is slightly fragile, but functionally the patch satisfies the stated requirements with no critical bugs.",
+      "usage": {
+        "prompt_tokens": 7957,
+        "completion_tokens": 411,
+        "total_tokens": 8368,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 227
+        },
+        "cost": 0,
+        "opencode": {
+          "billing_source": "go",
+          "list_cost": 0.00139905,
+          "allowance": 0.00139905,
+          "tokens": {
+            "input": 7957,
+            "output": 411,
+            "reasoning": 227,
+            "cache_read": 0,
+            "cache_write_5m": 0,
+            "cache_write_1h": 0
+          }
+        }
+      }
+    }
+  },
+  "finished_at": 1796316528.9133282
+}

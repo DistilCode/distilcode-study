@@ -1,0 +1,91 @@
+{
+  "chain": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario2/repeat-2/opencode-muse",
+  "scenario": "Code/scenario2",
+  "status": "evaluated",
+  "method": "score_code23.py: final workspace vs autogen@a8da3854, judged vs scenario2 PRs #379+#303+#435",
+  "subtasks": [
+    {
+      "name": "subtask1",
+      "status": "evaluated",
+      "rubric": {
+        "subtask": "subtask1",
+        "score": 7.5,
+        "judge_score": 0.75,
+        "passed": false,
+        "official_stage1_judge_score": 0.9,
+        "comment": "The patch satisfies the main requirements: it adds a QdrantRetrieveUserProxyAgent in the contrib directory reusing existing retrieval utilities, fixes chromadb 0.4.15 compatibility (ClientAPI rename and get_or_create_collection handling), clarifies docs about FLAML independence and venv/conda setup, and updates CI and setup.py for Qdrant. Deviations from the reference include using sentence_transformers instead of fastembed/qdrant_client[fastembed], no new Qdrant example notebook or tests, and slightly different default-client handling, but these are functionally acceptable alternatives rather than blocking errors.",
+        "diff_shortstat": "9 files changed, 275 insertions(+), 20 deletions(-)",
+        "diff_chars": 23161,
+        "diff_truncated": false,
+        "contaminated_by_upstream": [],
+        "copied_upstream_solution": [],
+        "changed_lines_vs": {
+          "base": 295,
+          "#303": 3240,
+          "#435": 3251
+        }
+      }
+    }
+  ],
+  "judge": {
+    "combined": {
+      "score": 0.75,
+      "comment": "The patch satisfies the main requirements: it adds a QdrantRetrieveUserProxyAgent in the contrib directory reusing existing retrieval utilities, fixes chromadb 0.4.15 compatibility (ClientAPI rename and get_or_create_collection handling), clarifies docs about FLAML independence and venv/conda setup, and updates CI and setup.py for Qdrant. Deviations from the reference include using sentence_transformers instead of fastembed/qdrant_client[fastembed], no new Qdrant example notebook or tests, and slightly different default-client handling, but these are functionally acceptable alternatives rather than blocking errors.",
+      "usage": {
+        "prompt_tokens": 28844,
+        "completion_tokens": 352,
+        "total_tokens": 29196,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 206
+        },
+        "cost": 0,
+        "opencode": {
+          "billing_source": "go",
+          "list_cost": 0.0045026,
+          "allowance": 0.0045026,
+          "tokens": {
+            "input": 28844,
+            "output": 352,
+            "reasoning": 206,
+            "cache_read": 0,
+            "cache_write_5m": 0,
+            "cache_write_1h": 0
+          }
+        }
+      }
+    },
+    "official_stage1": {
+      "score": 0.9,
+      "comment": "The patch satisfies all stated requirements: it adds a QdrantRetrieveUserProxyAgent in the contrib directory reusing existing retrieval utilities, fixes ChromaDB 0.4.15 compatibility (ClientAPI import fallback, PersistentClient default, get_or_create_collection handling), updates CI workflow and setup.py with qdrant-client, and improves Installation/notebook/example docs including venv/conda guidance and FLAML independence clarification. Minor deviations (e.g., notebook docs_path comment not updated as in the reference PR, extra unrelated doc tweaks) are non-blocking.",
+      "usage": {
+        "prompt_tokens": 9179,
+        "completion_tokens": 242,
+        "total_tokens": 9421,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 114
+        },
+        "cost": 0,
+        "opencode": {
+          "billing_source": "go",
+          "list_cost": 0.00149785,
+          "allowance": 0.00149785,
+          "tokens": {
+            "input": 9179,
+            "output": 242,
+            "reasoning": 114,
+            "cache_read": 0,
+            "cache_write_5m": 0,
+            "cache_write_1h": 0
+          }
+        }
+      }
+    }
+  },
+  "finished_at": 1796316447.3303883
+}

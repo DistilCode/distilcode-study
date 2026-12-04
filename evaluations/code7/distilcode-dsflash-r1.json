@@ -1,0 +1,29 @@
+{
+  "chain": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario7/repeat-1/devfull-dsflash",
+  "scenario": "Code/scenario7",
+  "source_fingerprint": "826a3df41086b2b09af664ba09b3fa2bf36e46972bf690185c9359477cf56ee3",
+  "worker_pid": 472344,
+  "status": "evaluated",
+  "agent_calls": 0,
+  "subtasks": [
+    {
+      "name": "subtask1",
+      "source": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario7/repeat-1/devfull-dsflash/subtask-1/workspace-snapshot",
+      "source_kind": "workspace-snapshot",
+      "loss": 2.1173479511185203e-11,
+      "score": 10,
+      "result": {
+        "loss": 2.1173479511185203e-11,
+        "equation": "dP/dt = r*(1 - P/K)*P + r*P^(1/3) + r*P, with K = params[1]*40",
+        "comment": "Logistic population growth with an additional cube-root and linear growth term; fit to synthetic bio_pop_growth data reaches MSE ~2.1e-11."
+      },
+      "status": "evaluated"
+    }
+  ],
+  "started_at": 1796319072.9544032,
+  "judge_usage_file": "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Code/scenario7/repeat-1/devfull-dsflash/826a3df41086b2b0/judge_usage.jsonl",
+  "credential_status": {},
+  "official_evaluator_sha256": "08304ad96e091418561d31852e84b06b151312bcc093165223f7e3a956ec655c",
+  "finished_at": 1796319073.0532143,
+  "judge_usage": "no judge calls recorded"
+}

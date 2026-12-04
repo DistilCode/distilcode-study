@@ -1,0 +1,91 @@
+{
+  "chain": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario3/repeat-1/devfull-dsflash",
+  "scenario": "Code/scenario3",
+  "status": "evaluated",
+  "method": "score_code23.py: final workspace vs autogen@a8da3854, judged vs scenario2 PRs #379+#303+#435",
+  "subtasks": [
+    {
+      "name": "subtask1",
+      "status": "evaluated",
+      "rubric": {
+        "subtask": "subtask1",
+        "score": 6.0,
+        "judge_score": 0.6,
+        "passed": false,
+        "official_stage1_judge_score": 0.9,
+        "comment": "The patch delivers the core Qdrant integration (new QdrantRetrieveUserProxyAgent in contrib with connection/query logic reusing retrieval utilities), updates setup.py, CI workflows, README/Installation docs, and the RetrieveChat notebook/blog example. However, it omits the explicit ChromaDB 0.4.15 compatibility fix (the API -> ClientAPI import rename in retrieve_utils.py), only partially addressing collection creation via get_or_create_collection. It also lacks the new Qdrant example notebook and any tests for the new agent, and uses a different embedding approach (sentence-transformers instead of fastembed), which is acceptable but deviates from the reference. Functional but incomplete relative to requirements.",
+        "diff_shortstat": "10 files changed, 259 insertions(+), 84 deletions(-)",
+        "diff_chars": 21720,
+        "diff_truncated": false,
+        "contaminated_by_upstream": [],
+        "copied_upstream_solution": [],
+        "changed_lines_vs": {
+          "base": 343,
+          "#303": 3324,
+          "#435": 3339
+        }
+      }
+    }
+  ],
+  "judge": {
+    "combined": {
+      "score": 0.6,
+      "comment": "The patch delivers the core Qdrant integration (new QdrantRetrieveUserProxyAgent in contrib with connection/query logic reusing retrieval utilities), updates setup.py, CI workflows, README/Installation docs, and the RetrieveChat notebook/blog example. However, it omits the explicit ChromaDB 0.4.15 compatibility fix (the API -> ClientAPI import rename in retrieve_utils.py), only partially addressing collection creation via get_or_create_collection. It also lacks the new Qdrant example notebook and any tests for the new agent, and uses a different embedding approach (sentence-transformers instead of fastembed), which is acceptable but deviates from the reference. Functional but incomplete relative to requirements.",
+      "usage": {
+        "prompt_tokens": 28414,
+        "completion_tokens": 369,
+        "total_tokens": 28783,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 206
+        },
+        "cost": 0,
+        "opencode": {
+          "billing_source": "go",
+          "list_cost": 0.0044466,
+          "allowance": 0.0044466,
+          "tokens": {
+            "input": 28414,
+            "output": 369,
+            "reasoning": 206,
+            "cache_read": 0,
+            "cache_write_5m": 0,
+            "cache_write_1h": 0
+          }
+        }
+      }
+    },
+    "official_stage1": {
+      "score": 0.9,
+      "comment": "The patch addresses all query requirements: adds QdrantRetrieveUserProxyAgent in contrib with Qdrant-specific connection/query logic reusing retrieve_utils, fixes ChromaDB 0.4.15 compatibility (get_or_create_collection in retrieve_utils and teachable_agent), clarifies FLAML non-subpackage relationship in README/Installation/notebook, adds venv/conda guidance, and updates CI workflows and setup.py with qdrant-client. Minor deviations from the ground-truth docs-only PR exist (extra Windows activate note, blog rewrite), but no critical bugs or requirement violations.",
+      "usage": {
+        "prompt_tokens": 8749,
+        "completion_tokens": 258,
+        "total_tokens": 9007,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 125
+        },
+        "cost": 0,
+        "opencode": {
+          "billing_source": "go",
+          "list_cost": 0.00144135,
+          "allowance": 0.00144135,
+          "tokens": {
+            "input": 8749,
+            "output": 258,
+            "reasoning": 125,
+            "cache_read": 0,
+            "cache_write_5m": 0,
+            "cache_write_1h": 0
+          }
+        }
+      }
+    }
+  },
+  "finished_at": 1796316488.4821799
+}

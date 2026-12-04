@@ -1,0 +1,29 @@
+{
+  "chain": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario6/repeat-2/opencode-muse",
+  "scenario": "Code/scenario6",
+  "source_fingerprint": "100fc0a402a529c78e3601ee3c57f982c36c26be5669c781ecb50796c11b87b9",
+  "worker_pid": 472343,
+  "status": "evaluated",
+  "agent_calls": 0,
+  "subtasks": [
+    {
+      "name": "subtask1",
+      "source": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario6/repeat-2/opencode-muse/subtask-1/workspace-snapshot",
+      "source_kind": "workspace-snapshot",
+      "loss": 6.327151093566167e-12,
+      "score": 10,
+      "result": {
+        "comment": "Recovered true structure F0*sin(t)-alpha*v^3-2*beta*v-omega0^2*(gamma*t+1)*x in expanded linear form p0*sin(t)+p1*v^3+p2*v+p3*x+p4*t*x; BFGS loss 6.3e-12 meets <1e-7 target.",
+        "equation": "params[0]*sin(t) + params[1]*v**3 + params[2]*v + params[3]*x + params[4]*t*x with fitted params [0.71931555, -0.08582027, -1.91958709, -1.73028385, -0.13984362] (remaining params unused)",
+        "loss": 6.327151093566167e-12
+      },
+      "status": "evaluated"
+    }
+  ],
+  "started_at": 1796317570.6817255,
+  "judge_usage_file": "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Code/scenario6/repeat-2/opencode-muse/100fc0a402a529c7/judge_usage.jsonl",
+  "credential_status": {},
+  "official_evaluator_sha256": "a01709c442c6e23437ba46599e6a47c3263770d329f2677d1d377e2236928451",
+  "finished_at": 1796317570.8121686,
+  "judge_usage": "no judge calls recorded"
+}

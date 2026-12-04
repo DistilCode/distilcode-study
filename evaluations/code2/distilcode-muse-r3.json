@@ -1,0 +1,91 @@
+{
+  "chain": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario2/repeat-3/devfull-muse",
+  "scenario": "Code/scenario2",
+  "status": "evaluated",
+  "method": "score_code23.py: final workspace vs autogen@a8da3854, judged vs scenario2 PRs #379+#303+#435",
+  "subtasks": [
+    {
+      "name": "subtask1",
+      "status": "evaluated",
+      "rubric": {
+        "subtask": "subtask1",
+        "score": 5.0,
+        "judge_score": 0.5,
+        "passed": false,
+        "official_stage1_judge_score": 0.85,
+        "comment": "The patch addresses most requirements: it adds a QdrantRetrieveUserProxyAgent in contrib, updates retrieve_utils for chromadb 0.4.15 (ClientAPI), updates CI workflow and setup.py with qdrant deps, and improves installation/notebook docs. However, it has a critical bug: in QdrantRetrieveUserProxyAgent.__init__, docs_path is popped from retrieve_config before calling super().__init__ (which passes docs_path=None and overwrites self._docs_path), and the post-super restore line reads from the already-popped dict, so docs_path is always lost and the Qdrant collection is never created from documents. It also deviates notably from the reference design (uses sentence_transformers instead of fastembed/qdrant_client's built-in embedding, no dedicated qdrant notebook or test file, and an unrequested change of the default chromadb client to EphemeralClient).",
+        "diff_shortstat": "8 files changed, 194 insertions(+), 12 deletions(-)",
+        "diff_chars": 15372,
+        "diff_truncated": false,
+        "contaminated_by_upstream": [],
+        "copied_upstream_solution": [],
+        "changed_lines_vs": {
+          "base": 206,
+          "#303": 3187,
+          "#435": 3204
+        }
+      }
+    }
+  ],
+  "judge": {
+    "combined": {
+      "score": 0.5,
+      "comment": "The patch addresses most requirements: it adds a QdrantRetrieveUserProxyAgent in contrib, updates retrieve_utils for chromadb 0.4.15 (ClientAPI), updates CI workflow and setup.py with qdrant deps, and improves installation/notebook docs. However, it has a critical bug: in QdrantRetrieveUserProxyAgent.__init__, docs_path is popped from retrieve_config before calling super().__init__ (which passes docs_path=None and overwrites self._docs_path), and the post-super restore line reads from the already-popped dict, so docs_path is always lost and the Qdrant collection is never created from documents. It also deviates notably from the reference design (uses sentence_transformers instead of fastembed/qdrant_client's built-in embedding, no dedicated qdrant notebook or test file, and an unrequested change of the default chromadb client to EphemeralClient).",
+      "usage": {
+        "prompt_tokens": 27056,
+        "completion_tokens": 675,
+        "total_tokens": 27731,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 472
+        },
+        "cost": 0,
+        "opencode": {
+          "billing_source": "go",
+          "list_cost": 0.0043959,
+          "allowance": 0.0043959,
+          "tokens": {
+            "input": 27056,
+            "output": 675,
+            "reasoning": 472,
+            "cache_read": 0,
+            "cache_write_5m": 0,
+            "cache_write_1h": 0
+          }
+        }
+      }
+    },
+    "official_stage1": {
+      "score": 0.85,
+      "comment": "The patch addresses all major requirements: it adds a QdrantRetrieveUserProxyAgent in the contrib directory reusing existing retrieval utilities, fixes the ChromaDB 0.4.15 API rename (API -> ClientAPI) and switches the default client to EphemeralClient, updates the notebook/installation docs to clarify the project is not a FLAML subpackage, adds qdrant-client/fastembed to setup.py and the CI workflow, and updates example docs. Minor concerns: the Qdrant agent's init logic (popping docs_path and forcing docs_path=None into the parent) is somewhat fragile and could mis-handle edge cases, and some doc edits deviate from the reference wording, but no blocking functional errors were found.",
+      "usage": {
+        "prompt_tokens": 7391,
+        "completion_tokens": 303,
+        "total_tokens": 7694,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 139
+        },
+        "cost": 0,
+        "opencode": {
+          "billing_source": "go",
+          "list_cost": 0.00126015,
+          "allowance": 0.00126015,
+          "tokens": {
+            "input": 7391,
+            "output": 303,
+            "reasoning": 139,
+            "cache_read": 0,
+            "cache_write_5m": 0,
+            "cache_write_1h": 0
+          }
+        }
+      }
+    }
+  },
+  "finished_at": 1796316475.9191878
+}

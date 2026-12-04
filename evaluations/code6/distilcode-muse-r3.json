@@ -1,0 +1,29 @@
+{
+  "chain": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario6/repeat-3/devfull-muse",
+  "scenario": "Code/scenario6",
+  "source_fingerprint": "f7088bbbf351687262ad7885d98a29a55f96c7d9914a3ad554847f809b51c4e9",
+  "worker_pid": 472344,
+  "status": "evaluated",
+  "agent_calls": 0,
+  "subtasks": [
+    {
+      "name": "subtask1",
+      "source": "/root/agencybench-jobs/20261202-dev-vs-opencode/Code/scenario6/repeat-3/devfull-muse/subtask-1/workspace-snapshot",
+      "source_kind": "workspace-snapshot",
+      "loss": 6.327151093566167e-12,
+      "score": 10,
+      "result": {
+        "comment": "Nonlinear harmonic oscillator acceleration: forcing F0*sin(t), cubic+linear damping, time-stiffened spring. Linearized form enables convex fit.",
+        "equation": "params[0] * np.sin(t) + params[1] * v**3 + params[2] * v + params[3] * x + params[4] * t * x",
+        "loss": 6.327151093566167e-12
+      },
+      "status": "evaluated"
+    }
+  ],
+  "started_at": 1796318338.8533738,
+  "judge_usage_file": "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Code/scenario6/repeat-3/devfull-muse/f7088bbbf3516872/judge_usage.jsonl",
+  "credential_status": {},
+  "official_evaluator_sha256": "a01709c442c6e23437ba46599e6a47c3263770d329f2677d1d377e2236928451",
+  "finished_at": 1796318338.9903212,
+  "judge_usage": "no judge calls recorded"
+}

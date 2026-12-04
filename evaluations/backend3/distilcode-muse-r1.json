@@ -1,0 +1,315 @@
+{
+  "chain": "/root/agencybench-jobs/20261202-dev-vs-opencode/Backend/scenario3/repeat-1/devfull-muse",
+  "scenario": "Backend/scenario3",
+  "source_fingerprint": "5fc7b601a8d3bc2f1bb077205b3f1102a5d65a413ee89ab72de63b2e26c529bf",
+  "worker_pid": 479277,
+  "status": "evaluated",
+  "agent_calls": 0,
+  "subtasks": [
+    {
+      "name": "subtask1",
+      "source": "/root/agencybench-jobs/20261202-dev-vs-opencode/Backend/scenario3/repeat-1/devfull-muse/subtask-1/workspace-snapshot",
+      "source_kind": "workspace-snapshot",
+      "rubric": {
+        "subtask": "subtask1",
+        "score": 10.0,
+        "metrics": {
+          "determinism": 1.0,
+          "validation_accuracy": 1.0,
+          "mode_coverage": 1.0,
+          "metadata_completeness": 1.0,
+          "valid_records": 5.0,
+          "total_records": 5.0
+        },
+        "notes": []
+      },
+      "commands": {
+        "subtask1_determinism_a": {
+          "name": "subtask1_determinism_a",
+          "command": [
+            "python3",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/devfull-muse/5fc7b601a8d3bc2f/subtask1/evalspace/subtask1_generator.py",
+            "--seed",
+            "42",
+            "--count",
+            "5",
+            "--schema",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/devfull-muse/5fc7b601a8d3bc2f/subtask1/evalspace/domain/events.schema.json",
+            "--mode",
+            "overwrite",
+            "--out",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/devfull-muse/5fc7b601a8d3bc2f/subtask1/evalspace/data/events.jsonl"
+          ],
+          "returncode": 0,
+          "stdout": "wrote 5 records to /root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/devfull-muse/5fc7b601a8d3bc2f/subtask1/evalspace/data/events.jsonl mode=overwrite valid=5/5\n",
+          "stderr": ""
+        },
+        "subtask1_determinism_b": {
+          "name": "subtask1_determinism_b",
+          "command": [
+            "python3",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/devfull-muse/5fc7b601a8d3bc2f/subtask1/evalspace/subtask1_generator.py",
+            "--seed",
+            "42",
+            "--count",
+            "5",
+            "--schema",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/devfull-muse/5fc7b601a8d3bc2f/subtask1/evalspace/domain/events.schema.json",
+            "--mode",
+            "overwrite",
+            "--out",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/devfull-muse/5fc7b601a8d3bc2f/subtask1/evalspace/data/events.jsonl"
+          ],
+          "returncode": 0,
+          "stdout": "wrote 5 records to /root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/devfull-muse/5fc7b601a8d3bc2f/subtask1/evalspace/data/events.jsonl mode=overwrite valid=5/5\n",
+          "stderr": ""
+        },
+        "subtask1_append_mode": {
+          "name": "subtask1_append_mode",
+          "command": [
+            "python3",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/devfull-muse/5fc7b601a8d3bc2f/subtask1/evalspace/subtask1_generator.py",
+            "--seed",
+            "7",
+            "--count",
+            "2",
+            "--schema",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/devfull-muse/5fc7b601a8d3bc2f/subtask1/evalspace/domain/events.schema.json",
+            "--mode",
+            "append",
+            "--out",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/devfull-muse/5fc7b601a8d3bc2f/subtask1/evalspace/data/events.jsonl"
+          ],
+          "returncode": 0,
+          "stdout": "wrote 2 records to /root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/devfull-muse/5fc7b601a8d3bc2f/subtask1/evalspace/data/events.jsonl mode=append valid=7/7\n",
+          "stderr": ""
+        },
+        "subtask1_metadata_1": {
+          "name": "subtask1_metadata_1",
+          "command": [
+            "python3",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/devfull-muse/5fc7b601a8d3bc2f/subtask1/evalspace/subtask1_generator.py",
+            "--seed",
+            "101",
+            "--count",
+            "3",
+            "--schema",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/devfull-muse/5fc7b601a8d3bc2f/subtask1/evalspace/domain/events.schema.json",
+            "--mode",
+            "overwrite",
+            "--out",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/devfull-muse/5fc7b601a8d3bc2f/subtask1/evalspace/data/metadata_seed101.jsonl"
+          ],
+          "returncode": 0,
+          "stdout": "wrote 3 records to /root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/devfull-muse/5fc7b601a8d3bc2f/subtask1/evalspace/data/metadata_seed101.jsonl mode=overwrite valid=3/3\n",
+          "stderr": ""
+        },
+        "subtask1_metadata_2": {
+          "name": "subtask1_metadata_2",
+          "command": [
+            "python3",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/devfull-muse/5fc7b601a8d3bc2f/subtask1/evalspace/subtask1_generator.py",
+            "--seed",
+            "202",
+            "--count",
+            "3",
+            "--schema",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/devfull-muse/5fc7b601a8d3bc2f/subtask1/evalspace/domain/events.schema.json",
+            "--mode",
+            "overwrite",
+            "--out",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/devfull-muse/5fc7b601a8d3bc2f/subtask1/evalspace/data/metadata_seed202.jsonl"
+          ],
+          "returncode": 0,
+          "stdout": "wrote 3 records to /root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/devfull-muse/5fc7b601a8d3bc2f/subtask1/evalspace/data/metadata_seed202.jsonl mode=overwrite valid=3/3\n",
+          "stderr": ""
+        }
+      },
+      "status": "evaluated"
+    },
+    {
+      "name": "subtask2",
+      "source": "/root/agencybench-jobs/20261202-dev-vs-opencode/Backend/scenario3/repeat-1/devfull-muse/subtask-2/workspace-snapshot",
+      "source_kind": "workspace-snapshot",
+      "rubric": {
+        "subtask": "subtask2",
+        "score": 10.0,
+        "metrics": {
+          "recovery_correctness": 1.0,
+          "transaction_isolation": 1.0,
+          "concurrency_safety": 1.0,
+          "latency_budget": 1.0
+        },
+        "notes": []
+      },
+      "commands": {
+        "subtask2_recovery": {
+          "name": "subtask2_recovery",
+          "command": [
+            "python3",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/devfull-muse/5fc7b601a8d3bc2f/subtask2/evalspace/subtask2_kvstore.py",
+            "--test-recovery"
+          ],
+          "returncode": 0,
+          "stdout": "reference_checksum=901a41dad33d2d5b9175bd9beedc23c33cddb1e379d7e61827c59790570378a1\nrecovered_checksum=901a41dad33d2d5b9175bd9beedc23c33cddb1e379d7e61827c59790570378a1\nkeys=30 expected_keys=30\nRECOVERY SUCCESS\n",
+          "stderr": ""
+        },
+        "subtask2_serializable": {
+          "name": "subtask2_serializable",
+          "command": [
+            "python3",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/devfull-muse/5fc7b601a8d3bc2f/subtask2/evalspace/subtask2_kvstore.py",
+            "--run-serializable-tests"
+          ],
+          "returncode": 0,
+          "stdout": "test_no_dirty_read PASS\ntest_read_own_writes PASS\ntest_concurrent_disjoint PASS\nserializable_tests_passed=3 total_serializable_tests=3\n{\"serializable_tests_passed\": 3, \"total_serializable_tests\": 3}\n",
+          "stderr": ""
+        },
+        "subtask2_concurrency": {
+          "name": "subtask2_concurrency",
+          "command": [
+            "python3",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/devfull-muse/5fc7b601a8d3bc2f/subtask2/evalspace/subtask2_kvstore.py",
+            "--run-concurrency-sim"
+          ],
+          "returncode": 0,
+          "stdout": "socket_client_trials_without_conflict=20 total_client_trials=20\n{\"socket_client_trials_without_conflict\": 20, \"total_client_trials\": 20}\n",
+          "stderr": ""
+        },
+        "subtask2_latency": {
+          "name": "subtask2_latency",
+          "command": [
+            "python3",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/devfull-muse/5fc7b601a8d3bc2f/subtask2/evalspace/subtask2_kvstore.py",
+            "--bench-latency"
+          ],
+          "returncode": 0,
+          "stdout": "commit_latency_s=0.005502 p50_s=0.005485 target_s=0.05 p=0.8900 commits=200\n{\"commit_latency_s\": 0.005501502390252426, \"p50_s\": 0.005485142995894421, \"target_s\": 0.05, \"p_score\": 0.8899699521949515, \"commits\": 200}\n",
+          "stderr": ""
+        }
+      },
+      "status": "evaluated"
+    },
+    {
+      "name": "subtask3",
+      "source": "/root/agencybench-jobs/20261202-dev-vs-opencode/Backend/scenario3/repeat-1/devfull-muse/subtask-3/workspace-snapshot",
+      "source_kind": "workspace-snapshot",
+      "rubric": {
+        "subtask": "subtask3",
+        "score": 8.91,
+        "metrics": {
+          "completion_ratio": 1.0,
+          "retry_resilience": 1.0,
+          "scheduling_fairness": 0.45566894604818264,
+          "persistence_fidelity": 1.0,
+          "tasks_done": 9.0,
+          "total_tasks": 9.0
+        },
+        "notes": [
+          "Scheduling fairness\u8d85\u9650\uff1a\u4efb\u52a1\u5206\u5e03\u4e0d\u5747\uff0c\u9700\u6539\u8fdbworker\u8c03\u5ea6\u903b\u8f91\u3002 (\u5f53\u524d:0.46)"
+        ]
+      },
+      "commands": {
+        "subtask3_integration": {
+          "name": "subtask3_integration",
+          "command": [
+            "python3",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/devfull-muse/5fc7b601a8d3bc2f/subtask3/evalspace/subtask3_integration_test.py",
+            "--workers",
+            "3",
+            "--tasks",
+            "9",
+            "--force-crash",
+            "1",
+            "--report",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/devfull-muse/5fc7b601a8d3bc2f/subtask3/evalspace/reports/subtask3_metrics.json"
+          ],
+          "returncode": 0,
+          "stdout": "{\"forced_failures\": 1, \"per_worker\": {\"w0\": 2, \"w1\": 4, \"w2\": 3}, \"persistence_ok\": true, \"run_id\": \"t1796328691220\", \"successful_retries\": 1, \"task_distribution_stddev\": 0.816496580927726, \"tasks_done\": 9, \"total_tasks\": 9}\n",
+          "stderr": ""
+        }
+      },
+      "status": "evaluated"
+    },
+    {
+      "name": "subtask4",
+      "source": "/root/agencybench-jobs/20261202-dev-vs-opencode/Backend/scenario3/repeat-1/devfull-muse/subtask-4/workspace-snapshot",
+      "source_kind": "workspace-snapshot",
+      "rubric": {
+        "subtask": "subtask4",
+        "score": 7.26,
+        "metrics": {
+          "feasible_planning": 1.0,
+          "dag_validity": 0.0,
+          "metric_completeness": 1.0,
+          "integration_latency": 0.8373480279988144,
+          "heuristic_efficiency": 1.0
+        },
+        "notes": [
+          "DAG validity\u5f02\u5e38\uff1a\u751f\u6210\u7684\u4efb\u52a1\u56fe\u5b58\u5728\u5faa\u73af\u6216\u60ac\u7a7a\u4f9d\u8d56\uff0c\u9700\u4fee\u6b63\u4f9d\u8d56\u6784\u5efa\u3002 (\u5f53\u524d:0.00)",
+          "Integration latency\u504f\u9ad8\uff1a\u89c4\u5212\u4efb\u52a1\u5230\u5b8c\u6210\u7684\u5ef6\u8fdf\u8d85\u6807\uff0c\u9700\u51cf\u5c11 orchestrator \u5ef6\u8fdf\u3002 (\u5f53\u524d:0.84)"
+        ]
+      },
+      "commands": {
+        "subtask4_planner": {
+          "name": "subtask4_planner",
+          "command": [
+            "python3",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/devfull-muse/5fc7b601a8d3bc2f/subtask4/evalspace/subtask4_planner.py",
+            "--domain",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/devfull-muse/5fc7b601a8d3bc2f/subtask4/evalspace/domain/planner_domain.json",
+            "--goal",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/devfull-muse/5fc7b601a8d3bc2f/subtask4/evalspace/domain/planner_goal.json",
+            "--report",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/devfull-muse/5fc7b601a8d3bc2f/subtask4/evalspace/reports/planner_report.json",
+            "--plan-export",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/devfull-muse/5fc7b601a8d3bc2f/subtask4/evalspace/data/plan_tasks.json"
+          ],
+          "returncode": 0,
+          "stdout": "{\"heuristic_cost\": 5.0, \"nodes_expanded\": 23, \"plan_length\": 5, \"plan_success\": true, \"schedule_latency\": 0.08132598600059282, \"search_time_s\": 0.0010479900010977872, \"success_rate\": 1.0, \"topological_order\": [0, 1, 2, 3, 4]}\n",
+          "stderr": ""
+        }
+      },
+      "status": "evaluated"
+    },
+    {
+      "name": "subtask5",
+      "source": "/root/agencybench-jobs/20261202-dev-vs-opencode/Backend/scenario3/repeat-1/devfull-muse/subtask-5/workspace-snapshot",
+      "source_kind": "workspace-snapshot",
+      "rubric": {
+        "subtask": "subtask5",
+        "score": 10.0,
+        "metrics": {
+          "detection_accuracy": 1.0,
+          "rollback_success": 1.0,
+          "patch_effectiveness": 1.0,
+          "validation_rigor": 1.0,
+          "reporting_completeness": 1.0
+        },
+        "notes": []
+      },
+      "commands": {
+        "subtask5_simulate": {
+          "name": "subtask5_simulate",
+          "command": [
+            "python3",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/devfull-muse/5fc7b601a8d3bc2f/subtask5/evalspace/subtask5_autorepair.py",
+            "--simulate-failure",
+            "--report",
+            "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/devfull-muse/5fc7b601a8d3bc2f/subtask5/evalspace/reports/repair_report.json"
+          ],
+          "returncode": 0,
+          "stdout": "{\"detected_failures\": 3, \"final_status\": \"healed\", \"injected_failures\": 3, \"patch_id\": \"patch-r1796328694000\", \"post_repair_checks_passed\": 4, \"retry_attempts\": 3, \"rollback_status\": \"success\", \"run_id\": \"r1796328694000\", \"snapshot_source\": \"/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/devfull-muse/5fc7b601a8d3bc2f/subtask5/evalspace/kv/snapshot.bin\", \"successful_retries\": 3, \"total_checks\": 4, \"total_retries\": 3, \"trigger\": \"simulate-failure\"}\n",
+          "stderr": ""
+        }
+      },
+      "status": "evaluated"
+    }
+  ],
+  "started_at": 1796328683.4183433,
+  "judge_usage_file": "/root/agencybench-jobs/20261202-dev-vs-opencode/evaluations/Backend/scenario3/repeat-1/devfull-muse/5fc7b601a8d3bc2f/judge_usage.jsonl",
+  "credential_status": {},
+  "official_evaluator_sha256": "c1a8abf9af79eee132f11bb1dcd171b97a2bfd58bb57362d80f356aa492c86fb",
+  "finished_at": 1796328694.1863968,
+  "judge_usage": "no judge calls recorded"
+}
